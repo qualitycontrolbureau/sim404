@@ -9,7 +9,7 @@ BAD=0
 # Only these paths may be committed.
 git diff --cached --diff-filter=ACR --name-only | while IFS= read -r f; do
     case "$f" in
-        README.md|CHANGELOG.md|LICENSE|.gitignore|.gitattributes) ;;
+        README.md|CHANGELOG.md|SETUP.md|LICENSE|.gitignore|.gitattributes) ;;
         skill/*|versions/*|scripts/*|.githooks/*) ;;
         *) echo "BLOCKED (repo guard): $f is outside the published folders."; exit 1 ;;
     esac
