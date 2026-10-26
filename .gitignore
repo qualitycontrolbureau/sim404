@@ -1,0 +1,7 @@
+.obsidian/
+private/
+*.zip
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
