@@ -1,0 +1,14 @@
+{
+  "name": "sim404",
+  "description": "Sim404, a GM ruleset for AI roleplay. A world simulator. Story not found.",
+  "owner": {
+    "name": "Audrie"
+  },
+  "plugins": [
+    {
+      "name": "sim404",
+      "source": "./",
+      "description": "Run roleplay as a GM who simulates a consistent world instead of steering scenes into tropes."
+    }
+  ]
+}
