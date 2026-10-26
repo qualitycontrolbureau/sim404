@@ -2,7 +2,15 @@
 
 ## 1. Load the ruleset
 
-**Claude:** copy `skill/sim404/` into `~/.claude/skills/sim404/`, or upload the folder as a skill. In a Claude Project you can instead add `SKILL.md` and the templates as project files.
+**Claude app (web, desktop, mobile)** — works on every plan:
+1. Turn on **Settings → Capabilities → Code execution and file creation** (skills need it).
+2. Build `sim404-skill.zip` with `sh scripts/package-skill.sh` (or download it, once the repo has releases).
+3. Go to **Customize → Skills**, click **+** → **Create skill** → **Upload a skill**, and choose the zip.
+4. Make sure Sim404 is toggled on. Then just ask to play ("let's start a Sim404 session") or type `/init`. Claude loads the skill when your request matches; if it doesn't, say "use the Sim404 skill".
+
+**Claude Code:** copy `skill/sim404/` to `~/.claude/skills/sim404/`. Start it with `/sim404`.
+
+**Claude Project (no skill):** add `SKILL.md` to the project instructions and the templates as project files.
 
 **Gemini Gem / ChatGPT custom GPT / other chat AI:** paste everything in `skill/sim404/SKILL.md` below the `---` header block into the instructions field. Add the files in `skill/sim404/templates/` as knowledge files so `/save` can find them. If the current version misbehaves on your model, try an older one from `versions/` — the [changelog](CHANGELOG.md) notes which were built for which platform.
 
