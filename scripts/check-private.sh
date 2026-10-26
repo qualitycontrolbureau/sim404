@@ -7,10 +7,16 @@ cd "$(git rev-parse --show-toplevel)" || exit 1
 PATTERNS="$(git config --global core.hooksPath)/private-patterns.txt"
 FOUND=0
 
+# Addresses that are meant to be public: this repo's commit identity and the
+# co-author trailer. The guard scripts themselves hold the regexes, so skip them.
+ALLOW="$(git config user.email)|noreply@anthropic\.com"
+SKIP=":(exclude)scripts :(exclude).githooks"
+
 scan() {  # $1 = grep -E pattern or -F text, $2 = flag, $3 = label
-    files="$(git ls-files -z | xargs -0 grep -l -i $2 -- "$1" 2>/dev/null)"
-    commits="$(git log --all --format=%h -i $( [ "$2" = -F ] && echo --fixed-strings ) -G"$1" 2>/dev/null)"
-    meta="$(git log --all --format='%h %an %ae %cn %ce %B' | grep -i $2 -- "$1" | cut -d' ' -f1 | sort -u)"
+    files="$(git ls-files -z -- . $SKIP | xargs -0 grep -l -i $2 -- "$1" 2>/dev/null)"
+    commits="$(git log --all --format=%h -i $( [ "$2" = -F ] && echo --fixed-strings ) -G"$1" -- . $SKIP 2>/dev/null)"
+    meta="$(git log --all --format='%h%x09%an %ae %cn %ce %B' | tr '\n' ' ' | sed 's/ \([0-9a-f]\{7,\}\)	/\n\1	/g' \
+            | sed -E "s/$ALLOW//g" | grep -i $2 -- "$1" | cut -f1 | sort -u)"
     if [ -n "$files$commits$meta" ]; then
         echo "FOUND: $3"
         [ -n "$files" ] && printf '  file: %s\n' $files
