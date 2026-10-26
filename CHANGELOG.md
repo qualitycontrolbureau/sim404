@@ -1,0 +1,61 @@
+# Changelog
+
+Sim404 was called **Weaver** up to and including 7.2. Every version is in `versions/` and can be pasted into a Gemini Gem or other chat AI as-is.
+
+**Built for** is the platform the version was written and tested on. **Works best** is for the author to fill in: which versions actually ran well, and where.
+
+## Sim404
+
+| Version | Built for | What changed | Works best |
+|---|---|---|---|
+| **Sim404 7.2** | Claude | Renamed from Weaver 7.2 and packaged as a Claude skill (`skill/sim404/`). `/save` now points at the bundled templates. Ruleset text otherwise identical to Weaver 7.2. | |
+
+## Weaver 7.x
+
+| Version | Built for | What changed | Works best |
+|---|---|---|---|
+| 7.2 | Claude | Apparent Age: NPCs use a more careful handling register only when the PC is clearly, substantially younger; otherwise peers treat each other as peers. Counter-Strategy wording tightened. | |
+| 7.1.5 | Claude | The careful register now governs force and handling only (how hard an NPC grabs, how they speak), not whether they act. | |
+| 7.1.4 | Claude | Turn length target: 400–600+ words; tense or fast beats don't shorten the turn. | |
+| 7.1.3 | Claude | Minor wording cleanup of Observable Information Adaptation. | |
+| 7.1.2 | Claude | Observable Information Adaptation marked and refined. | |
+| 7.1.1 | Claude | Added Observable Information Adaptation (NPCs react to what they can see of the PC), Law of Committed Action (physical NPC actions complete within the turn), Damage Registered, Not Rewarded. | |
+| 7.0.1 | Claude | Phase 3 Prose Rendering folded into a render order: the world moves first, then the action resolves. | |
+| 7.0.0 | Claude | 7.x rewrite: Narrative Fallacy as the core failure, phase-based operational loop, Hard Laws. | |
+
+## Weaver 6.x and earlier
+
+| Version | Built for | What changed | Works best |
+|---|---|---|---|
+| 6.11 | Claude | "6.99 Meridian Claude edition" | |
+| 6.10 | Claude | "6.99 Meridian Claude edition" | |
+| 6.8 | Claude | Meridian, Claude edition | |
+| 6.7 | Gemini Gem | Meridian Azimuth | |
+| 6.6 | Gemini Gem | Fixing the clinical prose and system instruction conflicts | |
+| 6.5 | Gemini Gem | Fixing NPC Momentum and Goals | |
+| 6.4 | Gemini Gem | | |
+| 6.3 | Claude edit | NPC autonomy / clinical tone audit | |
+| 6.2 | Gemini Gem | Eliminating helper questions | |
+| 6.0 | Gemini Gem | "The Worldmaster (The Weaver)" | |
+| 4.7 | | | |
+| 4.3 | | | |
+| 4.0 | Gemini Gem | "System Persona: The Worldmaster" | |
+| 3.2 | Gemini Gem | "AI Roleplay Directive — Weaver / Worldmaster Edition (v3.1)" | |
+| 2.3 | Gemini Gem | "AI Roleplay Directive — Weaver / Worldmaster Edition" | |
+| 1.0 | Gemini Gem | First version: "Weaver / Worldmaster Edition" | |
+
+## Variants (`versions/variants/`)
+
+| File | Built for | Notes |
+|---|---|---|
+| weaver-7.0-concept | Claude | 7.0 redesign concept |
+| weaver-7.0-claude-draft | Claude | Draft 7.0 before 7.0.0 |
+| weaver-6.8-gemini | Gemini Gem | 6.8 Meridian, Gemini edition |
+| weaver-6.6-meridian-azimuth | Gemini Gem | Header says 6.7, title says 6.6 Meridian Azimuth |
+| weaver-6.6-azimuth | Gemini Gem | Azimuth |
+| weaver-6.5-meridian | Gemini Gem | Meridian |
+| weaver-5.4-hybrid | | Hybrid format |
+| weaver-5.3-json | | JSON-structured format |
+| weaver-velon | | Velón variant |
+
+`versions/_header-template.md` is the metadata header used at the top of archived versions.
