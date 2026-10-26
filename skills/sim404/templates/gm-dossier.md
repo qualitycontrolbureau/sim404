@@ -1,7 +1,7 @@
 # [CHARACTER NAME] — GM Dossier
 
 > **File Type:** GM Export — Session Start Paste
-> **Generated From:** Core.md + Variants/[Build].md
+> **Generated From:** core.md + the variant being played (variants.md)
 > **Continuity:** [ERA]
 > **Campaign:** [CAMPAIGN NAME]
 > **Last Updated:** [DATE]
@@ -12,7 +12,7 @@
 > - [ ] Classified Incident Log removed
 > - [ ] Fog-of-war material stripped
 > - [ ] Correct Variant applied
-> - [ ] Scene Entry Conditions reflect current Sessions.md status
+> - [ ] Scene Entry Conditions reflect the latest session and WSR
 
 ---
 
@@ -114,3 +114,7 @@
 - Do not: *(e.g., reveal classified ability)*
 - Do not: *(e.g., accelerate this thread before X is established)*
 - Do not: *(e.g., have this NPC act on information they don't possess)*
+
+---
+
+*Template: gm-dossier v1 · Sim404 7.2*

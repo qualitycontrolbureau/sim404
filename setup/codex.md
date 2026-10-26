@@ -25,12 +25,12 @@ The installed layout must be:
 .agents/skills/sim404/
   SKILL.md
   templates/
-    companion.md
-    core.md
+    character-companion.md
+    character-core.md
+    character-variants.md
+    character-voice.md
     gm-dossier.md
     session.md
-    variants.md
-    voice.md
     wsr-export.md
 ```
 

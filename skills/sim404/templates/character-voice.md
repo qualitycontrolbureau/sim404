@@ -2,7 +2,7 @@
 
 > **File Type:** Baseline Speech DNA
 > **Inherits From:** core.md
-> **Feeds Into:** Variants.md (deviation notes only — do not duplicate here)
+> **Feeds Into:** variants.md (deviation notes only — do not duplicate here)
 > **Do Not Add:** Session state, campaign hooks, variant-specific behavior
 > **Last Updated:** [DATE]
 
@@ -86,3 +86,7 @@
 - **Primary:** *(closest match)*
 - **Secondary:** *(texture reference)*
 - **Contrast:** *(what this voice is explicitly unlike)*
+
+---
+
+*Template: character-voice v1 · Sim404 7.2*

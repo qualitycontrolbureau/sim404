@@ -21,25 +21,46 @@ To install Sim404 so you don't paste it every time, see the setup for your platf
 
 ## 1. Build your character (once)
 
-Fill these in for your PC.
+Fill these in for your PC. Each template's filled copy goes in your character's folder (see below).
 
-| Template | What it holds |
-|---|---|
-| `core.md` | Immutable facts: classification, history, classified skills and incidents |
-| `voice.md` | Baseline speech: register, tone, verbal habits |
-| `variants.md` | How the character shifts under specific circumstances (only what changes from Core and Voice) |
-| `companion.md` | A recurring NPC attached to the PC, documented deeply enough to play consistently |
+| Template | Filled copy | What it holds |
+|---|---|---|
+| `character-core.md` | `core.md` | Immutable facts: classification, history, classified skills and incidents |
+| `character-voice.md` | `voice.md` | Baseline speech: register, tone, verbal habits |
+| `character-variants.md` | `variants.md` | How the character shifts under specific circumstances (only what changes from Core and Voice) |
+| `character-companion.md` | `companions/<name>.md` | A recurring NPC attached to the PC, documented deeply enough to play consistently |
 
 ## Where to keep your files
 
 Your character and campaign files are yours, not the GM's. Keep them somewhere outside the AI: a notes app like Obsidian, or a folder on Google Drive, iCloud or OneDrive. Then you have them on every device and can copy out just what a session needs.
 
+Characters live in their own folders, so one character can play in several campaigns. Each campaign gets a folder for its dossier, openers, sessions and WSRs:
+
+```
+Characters/
+  <name>/
+    core.md
+    voice.md
+    variants.md
+    companions/
+      <companion>.md
+Campaigns/
+  <campaign>/
+    dossier.md         → to the GM
+    opener.md          → to the GM (optional)
+    session-01.md      your record
+    wsr-01.md
+    session-02.md      your record
+    wsr-02.md          → to the GM (latest only)
+```
+
 | File | Give it to the GM? |
 |---|---|
-| GM dossier | Yes, at the start of each session |
-| Latest WSR export | Yes, when continuing |
-| Core, Voice, Variants, Companion | No. The dossier is built from them with classified material stripped |
-| Sessions file | No. It's the full record, and the GM would use what it shouldn't know |
+| `dossier.md` | Yes, at the start of each session |
+| Latest `wsr-NN.md` | Yes, when continuing. Older WSRs are history: each new one carries forward everything still true |
+| `opener.md` | Optional, for an in medias res start |
+| `core`, `voice`, `variants`, companions | No. The dossier is built from them with classified material stripped |
+| `session-NN.md` | No. They're the full record, and the GM would use what it shouldn't know |
 
 ## 2. Start a session
 
@@ -55,12 +76,12 @@ Use `[square brackets]` to ask the GM something out of character (where is every
 
 `/save` always produces both of these. They are deliberately different.
 
-| | **WSR Export** (`wsr-export.md`) | **Session Report** (`session.md`) |
+| | **World State Report** (`wsr-export.md`) | **Session Report** (`session.md`) |
 |---|---|---|
 | **Reader** | The next GM instance | You, and the campaign |
 | **Holds** | Current world state only — what the next chat needs to pick up the scene | Everything that happened, in detail |
 | **Fog of war** | Kept. It leaves out facts the GM shouldn't be holding, so the next instance can't leak them into play | None — it's your record |
-| **Where it goes** | Into the next chat as the handoff | Appended to your Sessions file; never edit old entries |
+| **Where it goes** | `wsr-NN.md`, then into the next chat as the handoff | `session-NN.md`, one per session; keep them all |
 
 Don't "fix" the WSR by adding more facts to it. Its gaps are the point: an AI that knows everything will use it.
 

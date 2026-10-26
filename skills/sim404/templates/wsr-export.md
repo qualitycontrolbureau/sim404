@@ -1,8 +1,9 @@
 ---
 
-**SYSTEM NOTE**
+**SYSTEM NOTE — WORLD STATE REPORT (WSR)**
 Export summary follows. Upload this into a new chat alongside [SYSTEM/RULESET NAME]. Paste [CHARACTER DOSSIER NAME] into the chat directly. 
 The [GM TITLE] should treat all established facts below as canon and pick up from the current world state. 
+This report replaces the previous WSR, which the next GM will not see. Carry forward everything from the previous WSR that is still true (established canon, NPC status, the knowledge map, open threads), even if it did not come up this session.
 
 
 ---
@@ -187,3 +188,5 @@ as it sits right now.]
 *The next move belongs to [PC NAME / NPC NAME if relevant].*
 
 ---
+
+*Template: wsr-export v1 · Sim404 7.2*

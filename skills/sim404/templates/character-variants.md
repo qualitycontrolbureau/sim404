@@ -1,7 +1,7 @@
 # [CHARACTER NAME] — Variants
 
 > **File Type:** Build Overlays
-> **Inherits From:** Core.md (facts), Voice.md (baseline speech)
+> **Inherits From:** core.md (facts), voice.md (baseline speech)
 > **Purpose:** Circumstance-specific behavior, emotional register shifts, voice deviation from baseline
 > **Last Updated:** [DATE]
 
@@ -96,3 +96,7 @@
 ## Variant: [NAME]
 
 *(Repeat structure above for each additional build.)*
+
+---
+
+*Template: character-variants v1 · Sim404 7.2*

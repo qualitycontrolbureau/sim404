@@ -1,7 +1,7 @@
 # [COMPANION NAME] — Companion File
 
 > **File Type:** Attached Character — Non-PC
-> **Attached To:** [[Core - [CHARACTER NAME]]]
+> **Attached To:** Characters/[CHARACTER NAME]/core.md
 > **Visibility:** *(Public / Semi-Known / Classified — see Visibility Map below)*
 > **Last Updated:** [DATE]
 
@@ -129,3 +129,5 @@
 - **Do not:**
 
 ---
+
+*Template: character-companion v1 · Sim404 7.2*

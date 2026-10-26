@@ -1,25 +1,22 @@
-# [CHARACTER NAME] — [CAMPAIGN NAME] — Sessions
+# [CHARACTER NAME] — [CAMPAIGN NAME] — Session [NUMBER]
 
-> **File Type:** Living Record — Append Only
-> **Do Not Edit:** Prior entries once logged
-> **Feeds Into:** Dossier.md (current status block only)
+> **File Type:** Session Report — one file per session
+> **Saved As:** Campaigns/[CAMPAIGN]/session-[NN].md, alongside wsr-[NN].md from the same `/save`
+> **Do Not Edit:** Once the next session starts
+> **Feeds Into:** dossier.md (current status block only)
 > **Last Updated:** [DATE]
 
 ---
 
 > ### How to Use This File
 >
-> One entry per session. Log immediately after — memory degrades fast.
-> The Classified Incident Log in Core.md is for landmark events only.
-> Everything else lives here.
+> One file per session, numbered. Write it right after the session — memory degrades fast.
+> Sessions stack: keep every one. Together they are the campaign record. Never paste them to the GM.
+> The Classified Incident Log in core.md is for landmark events only. Everything else lives here.
 
 ---
 
-## Session Log
-
----
-
-### SESSION [NUMBER] — [DATE]
+## SESSION [NUMBER] — [DATE]
 
 **CLASSIFICATION:** [Open / Restricted / Air-Gapped]
 **Location:** [Where the scene opens]
@@ -109,6 +106,8 @@
 
 **LINES WORTH KEEPING**
 
-*(Any phrase, image, or beat too good to lose even if cut. Paste directly to Scraps/Lines-Worth-Keeping.md)*
+*(Any phrase, image, or beat too good to lose even if cut. Copy to a running lines-worth-keeping file in your notes)*
 
 ---
+
+*Template: session v1 · Sim404 7.2*

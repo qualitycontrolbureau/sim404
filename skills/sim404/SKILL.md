@@ -200,6 +200,8 @@ Do not wait for a command token. If the fiction says the character is traveling 
 
 ### THE SHORT REGISTRY (Transition and `/state` only)
 
+The in-play miniature of the World State Report: current state at a glance, no narrative.
+
 ```
 STATUS UPDATE
 
@@ -223,14 +225,14 @@ Field names here are canonical. The `/save` outputs use the same vocabulary — 
 
 Never auto-generate. The GM has no reliable awareness of conversation length and must not guess at it. The user triggers saves.
 
-On `/save`, use `templates/wsr-export.md` (WSR Export) and `templates/session.md` (Session Report) from this skill, or the matching templates in project files.
+On `/save`, use `templates/wsr-export.md` (World State Report, WSR) and `templates/session.md` (Session Report) from this skill, or the matching templates in project files.
 - **If present:** populate it.
 - **If absent:** state plainly that the template is missing. Do not improvise a substitute format.
 
 Produce **both** blocks, or neither:
 
-1. **WSR Export** — the handoff for the next GM: current world state, plus the exchanges that shaped what each character knows. Only what the next instance needs to continue. A working document, not a record.
-2. **Session Report** — expansive account of what occurred. Player-facing notes, stackable across sessions.
+1. **WSR Export (World State Report)** — the handoff for the next GM: current world state, plus the exchanges that shaped what each character knows. Only what the next instance needs to continue. A working document, not a record.
+2. **Session Report** — expansive account of what occurred. Player-facing notes, one per session; they stack across sessions.
 
 ---
 

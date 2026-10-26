@@ -27,12 +27,12 @@ The app and Claude Code are installed separately: the uploaded skill doesn't app
 Skills belong to your account and work inside any Project, so a Project can do the session setup for you.
 
 1. Create a Project named after the campaign.
-2. Add as project files: the **GM dossier** and the **latest WSR export**. Only those two. Anything in project files is visible to the GM in every chat, and Core, Variants and the Sessions file hold classified facts and the full record — keep those in your own notes (see [where to keep your files](../GUIDE.md#where-to-keep-your-files)).
+2. Add as project files: the **GM dossier** and the **latest WSR export**. Only those two. Anything in project files is visible to the GM in every chat, and your character files and session reports hold classified facts and the full record — keep those in your own notes (see [where to keep your files](../GUIDE.md#where-to-keep-your-files)).
 3. Paste this into the Project instructions:
 
    > Every chat in this project is a Sim404 session. Use the Sim404 skill. The GM dossier and the latest WSR export are in the project files: treat them as canon and pick up from the WSR's current world state. Wait for my `/init` before starting.
 
-4. After each `/save`, replace the old WSR in the project files with the new one, and append the Session Report to your Sessions file.
+4. After each `/save`, replace the old WSR in the project files with the new one, and save the Session Report as the next `session-NN.md` in your campaign folder.
 
 Each new chat in the Project then starts already loaded: type `/init` and play.
 

@@ -8,7 +8,7 @@ Sim404 was called **Weaver** up to and including 7.2. Every version is in `versi
 
 | Version | Built for | What changed | Works best |
 |---|---|---|---|
-| **Sim404 7.2** | Claude | Renamed from Weaver 7.2 and packaged as a Claude skill and Claude Code plugin (`skills/sim404/`). `/save` now points at the bundled templates. WSR Export description reworded so it matches the WSR template (current state plus the exchanges that shaped what each character knows). Ruleset otherwise identical to Weaver 7.2. | |
+| **Sim404 7.2** | Claude | Renamed from Weaver 7.2 and packaged as a Claude skill and Claude Code plugin (`skills/sim404/`). `/save` now points at the bundled templates. WSR Export description reworded so it matches the WSR template (current state plus the exchanges that shaped what each character knows). "WSR" spelled out as World State Report; Short Registry described as its in-play miniature; Session Reports are one file per session. Templates renamed (`character-core`, `character-voice`, `character-variants`, `character-companion`), given version footers (v1), and the WSR template now tells the GM to carry forward everything still true. Ruleset otherwise identical to Weaver 7.2. | |
 
 ## Weaver 7.x
 

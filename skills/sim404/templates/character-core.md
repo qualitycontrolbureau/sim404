@@ -95,7 +95,7 @@
 
 > ⚠️ **AIR-GAPPED — NEVER PASTE TO GM**
 > Reserved for landmark events only — fixed, locked, permanently character-shaping.
-> Living session records go in Campaigns/[Name]/Sessions.md.
+> Session records go in Campaigns/[CAMPAIGN]/session-NN.md.
 
 ### [Incident Name]
 
@@ -111,10 +111,14 @@
 
 ## GM Export Checklist
 
-*(Strip before generating Campaigns/[Name]/Dossier.md)*
+*(Strip before generating Campaigns/[CAMPAIGN]/dossier.md)*
 
 - [ ] Remove: Classified Skillset section
 - [ ] Remove: Classified Incident Log
 - [ ] Remove: *(character-specific classified detail)*
 - [ ] Retain: *(what the GM must have to run the world correctly)*
 - [ ] Retain: *(active hooks or scene-entry conditions)*
+
+---
+
+*Template: character-core v1 · Sim404 7.2*
