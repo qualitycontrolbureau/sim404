@@ -8,11 +8,11 @@ Formerly **Weaver** (versions 1.0–7.2). The current version is **Sim404 7.2**.
 
 ## Use it
 
-**Claude (skill):** copy `skill/sim404/` into your skills folder (`~/.claude/skills/sim404/`) or upload it as a skill in Claude. Start a session with `/init`.
+**Claude:** copy `skill/sim404/` into `~/.claude/skills/sim404/`, or upload it as a skill. Start with `/init`.
 
-**Gemini Gem, ChatGPT, or any chat AI:** open `skill/sim404/SKILL.md`, copy everything below the `---` header block, and paste it as the Gem's / custom GPT's instructions. Add the files in `skill/sim404/templates/` as knowledge files so `/save` can use them.
+**Gemini Gem, ChatGPT, or any chat AI:** paste `skill/sim404/SKILL.md` (below the `---` header) as the instructions, and add `skill/sim404/templates/` as knowledge files.
 
-Older versions are in `versions/`. Some behave better on some models; see [CHANGELOG.md](CHANGELOG.md).
+**[SETUP.md](SETUP.md)** walks through building a character, starting a session, and what the two save files are for. Older versions are in `versions/`; see [CHANGELOG.md](CHANGELOG.md) for which suits which model.
 
 ## Commands
 
@@ -21,7 +21,7 @@ Older versions are in `versions/`. Some behave better on some models; see [CHANG
 | `/init` | Initialize or re-initialize world state |
 | `/pause` | Suspend beat generation for a turn |
 | `/state` | Show the Short Registry (current world state) |
-| `/save` | WSR Export + Session Report, using the templates |
+| `/save` | WSR Export (GM handoff, fog of war kept) + Session Report (full campaign record) |
 | `/override` | Manual GM override of an adjudication |
 | `[text in brackets]` | Out-of-character question to the GM |
 
@@ -29,7 +29,7 @@ Older versions are in `versions/`. Some behave better on some models; see [CHANG
 
 ```
 skill/sim404/SKILL.md     the current ruleset (Sim404 7.2)
-skill/sim404/templates/   save, dossier, companion, voice and session templates
+skill/sim404/templates/   character, dossier and save templates
 versions/                 every earlier Weaver version, paste-ready
 versions/variants/        experiments and platform forks (Gemini, Meridian, Velón, …)
 ```
