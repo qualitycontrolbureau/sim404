@@ -229,7 +229,7 @@ On `/save`, use `templates/wsr-export.md` (WSR Export) and `templates/session.md
 
 Produce **both** blocks, or neither:
 
-1. **WSR Export** — compressed handoff state for continuation in a new chat. Current world state only. A working document, not a record.
+1. **WSR Export** — the handoff for the next GM: current world state, plus the exchanges that shaped what each character knows. Only what the next instance needs to continue. A working document, not a record.
 2. **Session Report** — expansive account of what occurred. Player-facing notes, stackable across sessions.
 
 ---
