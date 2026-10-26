@@ -1,10 +1,21 @@
 # Playing Sim404
 
-This guide works on any platform. To load Sim404 first, see the setup for yours in [`setup/`](setup/):
+## Quick start
+
+1. Paste [`skills/sim404/SKILL.md`](skills/sim404/SKILL.md) (everything below the `---` header) into a new chat with any AI.
+2. Open in medias res: drop your character into the middle of a scene and act.
+
+   > It's raining. I'm halfway up the fire escape with a stolen ledger under my coat when the window above me slides open.
+
+That's enough to play. Everything below makes it better: a dossier gives the GM your character, saves let you continue in a new chat.
+
+## Proper setup
+
+To install Sim404 so you don't paste it every time, see the setup for your platform in [`setup/`](setup/):
 
 - [Claude](setup/claude.md) — app, Claude Code, Projects
 
-**Any other chat AI** (Gemini Gem, ChatGPT custom GPT, …): paste `skills/sim404/SKILL.md` below the `---` header block into the instructions field, and add the files in `skills/sim404/templates/` as knowledge files so `/save` can find them. If the current version misbehaves on your model, try an older one from `versions/`; the [changelog](CHANGELOG.md) notes which were built for which platform.
+**Any other chat AI** (Gemini Gem, ChatGPT custom GPT, …): put `SKILL.md` into the instructions field, and add the files in `skills/sim404/templates/` as knowledge files so `/save` can find them. If the current version misbehaves on your model, try an older one from `versions/`; the [changelog](CHANGELOG.md) notes which were built for which platform.
 
 ## 1. Build your character (once)
 
@@ -29,6 +40,8 @@ Your character and campaign files are yours, not the GM's. Keep them somewhere o
 | Sessions file | No. It's the full record, and the GM would use what it shouldn't know |
 
 ## 2. Start a session
+
+A dossier is optional (an in medias res opener works without one) but it gives the GM your character's appearance, relationships and what they know, so it gets them right from the first turn.
 
 1. Fill in `gm-dossier.md` from Core + the variant you're playing. Work through its **Export Verification** checklist: strip anything classified and anything the GM shouldn't know yet.
 2. Open a new chat with Sim404 loaded. Paste the dossier in, and the latest WSR export if you're continuing.
