@@ -17,6 +17,10 @@ Formerly **Weaver** (versions 1.0–7.2). The current version is **Sim404 7.2**.
 
 **Claude app (web, desktop, mobile):** download `sim404-skill.zip` from [Releases](../../releases), then **Customize → Skills → + → Create skill → Upload a skill**. Full steps, including a Project per campaign: [setup/claude.md](setup/claude.md).
 
+**ChatGPT:** use a Project with the ruleset and save templates. See [setup/chatgpt.md](setup/chatgpt.md).
+
+**Codex:** load the files for a session, or optionally copy the skill into a supported skill folder. See [setup/codex.md](setup/codex.md).
+
 **Other platforms:** see [`setup/`](setup/), or paste `skills/sim404/SKILL.md` (below the `---` header) as the instructions and add `skills/sim404/templates/` as knowledge files.
 
 **[GUIDE.md](GUIDE.md)** covers playing on any platform: building a character, where to keep your files, starting a session, and what the two save files are for. Older versions are in `versions/`; see [CHANGELOG.md](CHANGELOG.md) for which suits which model.
@@ -38,7 +42,7 @@ Formerly **Weaver** (versions 1.0–7.2). The current version is **Sim404 7.2**.
 skills/sim404/SKILL.md    the current ruleset (Sim404 7.2)
 skills/sim404/templates/  character, dossier and save templates
 .claude-plugin/           makes this repo installable as a Claude Code plugin
-setup/                    per-platform setup (claude.md, …)
+setup/                    per-platform setup (claude.md, chatgpt.md, codex.md)
 versions/                 every earlier Weaver version, paste-ready
 versions/variants/        experiments and platform forks (Gemini, Meridian, Velón, …)
 ```
