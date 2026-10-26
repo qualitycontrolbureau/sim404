@@ -14,8 +14,10 @@ That's enough to play. Everything below makes it better: a dossier gives the GM 
 To install Sim404 so you don't paste it every time, see the setup for your platform in [`setup/`](setup/):
 
 - [Claude](setup/claude.md) — app, Claude Code, Projects
+- [ChatGPT](setup/chatgpt.md) — Project sources, session setup and saves
+- [Codex](setup/codex.md) — session-only loading or optional local skill installation
 
-**Any other chat AI** (Gemini Gem, ChatGPT custom GPT, …): put `SKILL.md` into the instructions field, and add the files in `skills/sim404/templates/` as knowledge files so `/save` can find them. If the current version misbehaves on your model, try an older one from `versions/`; the [changelog](CHANGELOG.md) notes which were built for which platform.
+**Any other chat AI** (for example, a Gemini Gem): put `SKILL.md` into the instructions field, and add the files in `skills/sim404/templates/` as knowledge files so `/save` can find them. If the current version misbehaves on your model, try an older one from `versions/`; the [changelog](CHANGELOG.md) notes which were built for which platform.
 
 ## 1. Build your character (once)
 
@@ -67,3 +69,13 @@ The GM can't tell how long the chat is, so it never saves on its own. Type `/sav
 ## 4. Full transcripts (optional)
 
 Sim404 doesn't keep raw transcripts; the Session Report is the record. If you want the full conversation anyway (useful on models that summarize poorly), export it from your chat app and keep it with your campaign notes rather than feeding it back to the GM.
+
+## 5. Checking a new platform
+
+Before you rely on a campaign on a platform Sim404 hasn't been tested on:
+
+1. Ask the GM to confirm it can read the ruleset and both save templates, without starting play.
+2. Start a small scene; use `/state` and confirm it shows the Short Registry only.
+3. Ask a `[bracketed]` out-of-character question without acting; confirm no in-world time passes.
+4. Use `/save`; confirm it produces both files and doesn't invent facts.
+5. Start a fresh chat with only the ruleset, templates, dossier and saved WSR. Check positions, elapsed time, gear and who knows what.
