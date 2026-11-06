@@ -121,4 +121,4 @@
 
 ---
 
-*Template: character-core v1 · Sim404 7.2*
+*Template: character-core v1 · Sim404 7.4*

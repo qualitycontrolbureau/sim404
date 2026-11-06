@@ -4,18 +4,18 @@
 
 Sim404 is a GM ruleset for AI roleplay. The AI runs a consistent world instead of steering scenes toward tropes or a satisfying story beat: NPCs act from what they know and the last thirty seconds, things stay where they were left, and nothing arrives because the scene "needs" it.
 
-Formerly **Weaver** (versions 1.0–7.2). The current version is **Sim404 7.2**.
+Formerly **Weaver** (versions 1.0–7.2). The current version is **Sim404 7.4**.
 
 ## Use it
 
 **Claude Code** — two commands:
 
 ```
-/plugin marketplace add OWNER/sim404
+/plugin marketplace add qualitycontrolbureau/sim404
 /plugin install sim404@sim404
 ```
 
-**Claude app (web, desktop, mobile):** download `sim404-skill.zip` from [Releases](../../releases), then **Customize → Skills → + → Create skill → Upload a skill**. Full steps, including a Project per campaign: [setup/claude.md](setup/claude.md).
+**Claude app (web, desktop, mobile):** on a paid plan, **Customize → Plugins → Add → Add marketplace** → `qualitycontrolbureau/sim404`, then install sim404; it updates itself. On the Free plan, upload `sim404-skill.zip` from [Releases](../../releases). Full steps: [setup/claude.md](setup/claude.md).
 
 **ChatGPT:** use a Project with the ruleset and save templates. See [setup/chatgpt.md](setup/chatgpt.md).
 
@@ -39,7 +39,7 @@ Formerly **Weaver** (versions 1.0–7.2). The current version is **Sim404 7.2**.
 ## Layout
 
 ```
-skills/sim404/SKILL.md    the current ruleset (Sim404 7.2)
+skills/sim404/SKILL.md    the current ruleset (Sim404 7.4)
 skills/sim404/templates/  character, dossier and save templates
 .claude-plugin/           makes this repo installable as a Claude Code plugin
 setup/                    per-platform setup (claude.md, chatgpt.md, codex.md)

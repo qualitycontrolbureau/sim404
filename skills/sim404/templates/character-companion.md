@@ -130,4 +130,4 @@
 
 ---
 
-*Template: character-companion v1 · Sim404 7.2*
+*Template: character-companion v1 · Sim404 7.4*

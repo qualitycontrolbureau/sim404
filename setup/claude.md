@@ -4,23 +4,32 @@ How to load Sim404 in Claude. For how to play (characters, sessions, saving), se
 
 ## Claude app (web, desktop, mobile)
 
-Works on every plan. You install it once and it's on all your devices.
+**Paid plans (Pro, Max, Ultra, Team, Enterprise): add it as a plugin.** It updates itself when the repo changes.
+
+1. In claude.ai or the desktop app, go to **Customize → Plugins → Add → Add marketplace**.
+2. Enter `qualitycontrolbureau/sim404`. If the repo is private, connect your GitHub account when asked and give the Claude GitHub App access to it.
+3. Install **sim404** from that marketplace. For automatic updates, turn on **Sync automatically** for the marketplace (or use **Check for updates**).
+4. Ask to play ("let's start a Sim404 session") or type `/init`. The skill works in chat on web, desktop and mobile, and syncs to Claude Code when you're signed in to the same account.
+
+**Free plan: upload the skill.**
 
 1. Turn on **Settings → Capabilities → Code execution and file creation** (skills need it).
-2. Download `sim404-skill.zip` from the repo's Releases page (or build it yourself with `sh scripts/package-skill.sh`).
+2. Download `sim404-skill.zip` from the repo's Releases page (or build it with `sh scripts/package-skill.sh`).
 3. Go to **Customize → Skills**, click **+** → **Create skill** → **Upload a skill**, and choose the zip.
-4. Make sure Sim404 is toggled on. Then ask to play ("let's start a Sim404 session") or type `/init`. Claude loads the skill when your request matches; if it doesn't, say "use the Sim404 skill".
+4. To update, delete the skill and upload the new zip.
+
+Use one route or the other, not both, or you'll have two Sim404 skills. If Claude doesn't pick the skill up, say "use the Sim404 skill".
 
 ## Claude Code
 
 ```
-/plugin marketplace add OWNER/sim404
+/plugin marketplace add qualitycontrolbureau/sim404
 /plugin install sim404@sim404
 ```
 
 Start it with `/sim404:sim404`, or just ask to play. `/plugin marketplace update sim404` pulls new versions.
 
-The app and Claude Code are installed separately: the uploaded skill doesn't appear in Claude Code, and the plugin doesn't appear in your chats.
+If you already added the plugin in the Claude app, you don't need this: it syncs to Claude Code when you're signed in with the same account.
 
 ## Recommended: one Project per campaign
 
