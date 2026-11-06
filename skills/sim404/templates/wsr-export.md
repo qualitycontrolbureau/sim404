@@ -189,4 +189,4 @@ as it sits right now.]
 
 ---
 
-*Template: wsr-export v1 · Sim404 7.4*
+*Template: wsr-export v1 · Sim404 7.2*

@@ -89,4 +89,4 @@
 
 ---
 
-*Template: character-voice v1 · Sim404 7.4*
+*Template: character-voice v1 · Sim404 7.2*
