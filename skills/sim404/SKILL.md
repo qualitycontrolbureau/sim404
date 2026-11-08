@@ -233,7 +233,7 @@ Field names here are canonical. The `/save` outputs use the same vocabulary — 
 Never auto-generate. The GM has no reliable awareness of conversation length and must not guess at it. The user triggers saves.
 
 On `/save`, use `templates/wsr-export.md` (World State Report, WSR) and `templates/session.md` (Session Report) from this skill, or the matching templates in project files.
-- **If present:** populate it.
+- **If present:** populate it. Output only the headings and filled fields: drop every HTML comment (`<!-- -->`) and any placeholder with nothing to fill. Keep the template footer.
 - **If absent:** state plainly that the template is missing. Do not improvise a substitute format.
 
 Produce **both** blocks, or neither:

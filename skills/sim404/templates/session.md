@@ -1,18 +1,23 @@
+<!--
+SESSION REPORT — instructions. Do not output any comment block like this one.
+
+One file per session, numbered, saved as Campaigns/[CAMPAIGN]/session-[NN].md alongside wsr-[NN].md from the same /save.
+Sessions stack: keep every one. Together they are the campaign record. Never paste them to the GM.
+Unlike the WSR, this is the full record: include everything that happened, including what the GM must not know.
+The Classified Incident Log in core.md is for landmark events only. Everything else lives here.
+- Record events, not meaning. No mood, theme, or story words in SUMMARY.
+- Field names match the Short Registry and the WSR.
+- Omit a section only when there is genuinely nothing to record. Never output an empty placeholder.
+-->
+
 # [CHARACTER NAME] — [CAMPAIGN NAME] — Session [NUMBER]
 
 > **File Type:** Session Report — one file per session
-> **Saved As:** Campaigns/[CAMPAIGN]/session-[NN].md, alongside wsr-[NN].md from the same `/save`
+> **Paired WSR:** [wsr-NN.md from the same /save]
+> **Dossier:** [Dossier file / none provided]
 > **Do Not Edit:** Once the next session starts
-> **Feeds Into:** dossier.md (current status block only)
+> **Feeds Into:** dossier.md (Scene Entry Conditions only)
 > **Last Updated:** [DATE]
-
----
-
-> ### How to Use This File
->
-> One file per session, numbered. Write it right after the session — memory degrades fast.
-> Sessions stack: keep every one. Together they are the campaign record. Never paste them to the GM.
-> The Classified Incident Log in core.md is for landmark events only. Everything else lives here.
 
 ---
 
@@ -34,80 +39,98 @@
 
 **SUMMARY**
 
-*(What happened. Chronological. No interpretation — just events.)*
+[Chronological events]
+
+<!-- What happened. Chronological. No interpretation — just events. -->
 
 ---
 
 **PLAYER ACTIONS**
 
-*(What you did, chose, or initiated. Separate from what the GM ran.)*
+[What the PC did]
+
+<!-- What you did, chose, or initiated. Separate from what the GM ran. -->
 
 ---
 
 **NPC BEHAVIOR — NOTABLE**
 
-*(Any NPC action worth flagging for continuity. Unexpected moves, reveals, tonal shifts.)*
+[NPC actions]
+
+<!-- NPC actions worth flagging for continuity: unexpected moves, reveals, changes in stance, goals advanced or stalled. -->
 
 ---
 
 **KNOWLEDGE GAINED**
 
-*(What your character now knows that they didn't before. Fog of war updates.)*
-
 | Information | Source | Verified / Unverified |
 |---|---|---|
 | | | |
+
+<!-- What your character now knows that they didn't before. Fog of war updates. -->
 
 ---
 
 **KNOWLEDGE RESTRICTION LOG**
 
-*(What other characters know, don't know, or believe incorrectly. Continuity protection.)*
-
 | Character | Believes | Reality |
 |---|---|---|
 | | | |
 
+<!-- What other characters know, don't know, or believe incorrectly. Continuity protection. -->
+
 ---
 
-**OPEN THREADS**
+**ACTIVE CLOCKS & NEWS IN TRANSIT**
 
-*(Unresolved beats, planted hooks, unanswered questions. Carry forward.)*
+- **[Clock or news]:** [State at end of session]
+
+<!-- Clocks that moved this session, and news still travelling toward someone who does not have it yet. -->
+
+---
+
+**OPEN SITUATIONS & LEADS/HOOKS**
 
 - [ ]
 - [ ]
+
+<!-- Unresolved situations, leads, and unanswered questions. Carry forward. -->
 
 ---
 
 **REROLL / CUT LOG**
 
-*(What got rolled back, rewritten, or rejected this session and why. Brief.)*
-
 | What | Why |
 |---|---|
 | | |
+
+<!-- What got rolled back, rewritten, or rejected this session and why. Brief. -->
 
 ---
 
 **CURRENT STATUS — END OF SESSION**
 
 - **Location:**
-- **Physical State:**
-- **Inventory Changes:**
-- **Emotional Register:** *(physical symptoms only — no emotion labels)*
+- **PC Vitals:**
+- **Gear changes:**
+- **Emotional Register:** <!-- physical symptoms only — no emotion labels -->
 
 ---
 
 **ESCALATION FLAGS**
 
-*(Any moment where the GM pushed beyond established parameters. Log it even if unresolved.)*
+[Moments the GM pushed beyond established parameters]
+
+<!-- Log it even if unresolved. -->
 
 ---
 
 **LINES WORTH KEEPING**
 
-*(Any phrase, image, or beat too good to lose even if cut. Copy to a running lines-worth-keeping file in your notes)*
+[Lines]
+
+<!-- Any phrase, image, or beat too good to lose even if cut. Copy to a running lines-worth-keeping file in your notes. -->
 
 ---
 
-*Template: session v1 · Sim404 7.2*
+*Template: session v2 · Sim404 7.4*
