@@ -10,7 +10,7 @@ This route uses uploaded Markdown files and project instructions, so it does not
 
 1. Create a ChatGPT Project for your campaign.
 2. Add `skills/sim404/SKILL.md` as a project source. Add the blank `templates/wsr-export.md` and `templates/session.md` files from that skill folder, keeping their filenames. These are the two required save templates.
-3. Fill out `gm-dossier.md` separately, following its export verification checklist. Upload the completed dossier. For a continuing campaign, also upload the latest completed WSR under a distinct name such as `campaign-current-wsr.md`.
+3. If the campaign has a World Foundation (`world.md`), upload it. Fill out `gm-dossier.md` separately, following its export verification checklist. Upload the completed dossier. For a continuing campaign, also upload the latest completed WSR under a distinct name such as `campaign-current-wsr.md`.
 4. Add these project instructions:
 
    > Use the attached SKILL.md as the Sim404 roleplay ruleset. Read it before play. The files wsr-export.md and session.md are the blank save templates. The completed GM dossier and campaign-current-wsr.md, when present, provide campaign context. Treat the latest WSR as current state. Do not start the scene until I send /init. Treat Sim404 command tokens as roleplay instructions. Before play, confirm that you can read the ruleset and both save templates; name anything missing. Do not invent a missing template.

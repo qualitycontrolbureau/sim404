@@ -45,4 +45,5 @@ skills/sim404/templates/  character, dossier and save templates
 setup/                    per-platform setup (claude.md, chatgpt.md, codex.md)
 versions/                 every earlier Weaver version, paste-ready
 versions/variants/        experiments and platform forks (Gemini, Meridian, Velón, …)
+examples/                 filled examples (snow-white/world.md)
 ```

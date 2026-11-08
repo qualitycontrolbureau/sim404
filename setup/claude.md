@@ -36,10 +36,10 @@ If you already added the plugin in the Claude app, you don't need this: it syncs
 Skills belong to your account and work inside any Project, so a Project can do the session setup for you.
 
 1. Create a Project named after the campaign.
-2. Add as project files: the **GM dossier** and the **latest WSR export**. Only those two. Anything in project files is visible to the GM in every chat, and your character files and session reports hold classified facts and the full record — keep those in your own notes (see [where to keep your files](../GUIDE.md#where-to-keep-your-files)).
+2. Add as project files: the **World Foundation** (`world.md`, if the campaign has one), the **GM dossier** and the **latest WSR export**. Only those. Anything in project files is visible to the GM in every chat, and your character files and session reports hold classified facts and the full record — keep those in your own notes (see [where to keep your files](../GUIDE.md#where-to-keep-your-files)).
 3. Paste this into the Project instructions:
 
-   > Every chat in this project is a Sim404 session. Use the Sim404 skill. The GM dossier and the latest WSR export are in the project files: treat them as canon and pick up from the WSR's current world state. Wait for my `/init` before starting.
+   > Every chat in this project is a Sim404 session. Use the Sim404 skill. The World Foundation, GM dossier and latest WSR export are in the project files: treat them as canon and pick up from the WSR's current world state. Where the World Foundation and the WSR disagree about the present, the WSR wins. Wait for my `/init` before starting.
 
 4. After each `/save`, replace the old WSR in the project files with the new one, and save the Session Report as the next `session-NN.md` in your campaign folder.
 

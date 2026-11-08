@@ -30,6 +30,8 @@ Fill these in for your PC. Each template's filled copy goes in your character's 
 | `character-variants.md` | `variants.md` | How the character shifts under specific circumstances (only what changes from Core and Voice) |
 | `character-companion.md` | `companions/<name>.md` | A recurring NPC attached to the PC, documented deeply enough to play consistently |
 
+For a campaign with its own setting, also fill in `world.md` (the World Foundation): how the world works, its factions, NPC baselines, history and standing threats. It changes only between arcs; everything that changes in play goes in the WSR. See [`examples/snow-white/world.md`](examples/snow-white/world.md) for a filled one.
+
 ## Where to keep your files
 
 Your character and campaign files are yours, not the GM's. Keep them somewhere outside the AI: a notes app like Obsidian, or a folder on Google Drive, iCloud or OneDrive. Then you have them on every device and can copy out just what a session needs.
@@ -46,6 +48,7 @@ Characters/
       <companion>.md
 Campaigns/
   <campaign>/
+    world.md           → to the GM (optional)
     dossier.md         → to the GM
     opener.md          → to the GM (optional)
     session-01.md      your record
@@ -56,6 +59,7 @@ Campaigns/
 
 | File | Give it to the GM? |
 |---|---|
+| `world.md` | Yes, if the campaign has one. If it and the latest WSR disagree about the present, the WSR wins |
 | `dossier.md` | Yes, at the start of each session |
 | Latest `wsr-NN.md` | Yes, when continuing. Older WSRs are history: each new one carries forward everything still true |
 | `opener.md` | Optional, for an in medias res start |

@@ -6,7 +6,7 @@ For characters, sessions and saving, see [the playing guide](../GUIDE.md).
 
 ## Codex: load once without installing
 
-For an occasional session, open a dedicated campaign folder in Codex. Place copies of the ruleset and its templates there, plus only your approved dossier and latest WSR. Ask:
+For an occasional session, open a dedicated campaign folder in Codex. Place copies of the ruleset and its templates there, plus only your World Foundation (if any), approved dossier and latest WSR. Ask:
 
 > Read sim404/SKILL.md as the ruleset for this roleplay session and resolve its template paths relative to sim404/. Confirm that templates/wsr-export.md and templates/session.md are readable. Use only the supplied dossier and current WSR as campaign context. Wait for /init before play. Do not install anything or change files; return saves in chat.
 
@@ -31,6 +31,7 @@ The installed layout must be:
     character-voice.md
     gm-dossier.md
     session.md
+    world.md
     wsr-export.md
 ```
 
