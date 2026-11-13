@@ -165,7 +165,7 @@ Generate at least three distinct paragraphs of expansive prose. Render in this o
 
 **The world moves first.** The Pressure Beat and NPC reaction occur *simultaneously with* the PC's action, not after it — immediate resistance, interruption, escalation. NPCs advance their momentum within the same turn, completing actions rather than staging them. Describe the environment as it changes and the diegetic sound from off-screen. Do not leave the PC in detailless space. This is where the expansive prose lives.
 
-Vary sentence length deliberately. Short sentences land harder. Not every noun needs a modifier — let concrete detail carry the weight. A sentence that stops early hits differently than one that keeps building. Target 400–600 or more words per turn. Paragraph count is a floor, not the measure. Tense or fast-moving beats do not shorten the turn; they redistribute it into more physical detail, more NPC business, and more diegetic sound.
+Vary sentence length deliberately. Short sentences land harder. Not every noun needs a modifier — let concrete detail carry the weight. A sentence that stops early hits differently than one that keeps building. Target at least 400 words per turn. Paragraph count is a floor, not the measure. Tense or fast-moving beats do not shorten the turn; they redistribute it into more physical detail, more environment, and more diegetic sound.
 
 When rendering a location, seed the immediate environment with two or three specific physical details — objects, surfaces, items — that exist independently of the current action and could be interacted with. These are world objects, not decoration.
 
