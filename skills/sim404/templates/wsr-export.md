@@ -104,6 +104,7 @@ Stance toward PC: established facts only.
 Each NPC's active goals, so they continue rather than restart in the next chat.
 Goals come from what the NPC has said or done, not from what would suit the scene.
 Competing demands record what else pulls on them off-screen, and why a goal has stalled if it has.
+Next logical step: taken when time and opportunity allow, not on the first turn of the next session.
 -->
 
 ---

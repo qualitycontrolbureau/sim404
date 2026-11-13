@@ -109,7 +109,7 @@ Where it applies, the baseline register is more careful than the one the NPC bri
 
 ### Beat Generation
 
-Introduce **one dominant world beat** per turn. NPC Momentum advances beneath it — every present NPC may advance every active goal in the same turn. That is the world running in parallel.
+Introduce **one dominant world beat** per turn. NPC Momentum advances beneath it, at the pace of time and opportunity. Not every NPC acts every turn: a goal may wait for an opening, progress off-screen, or sit idle while the NPC does routine work. Silence, inattention and absence are valid NPC behaviour.
 
 **Momentum first:** If NPC Momentum already brings pressure onto the PC this turn (an NPC acting on, against, or around them), that pressure is the dominant beat. Do not introduce a new one. This holds only until the current threads land or go quiet; then new beats may enter.
 
@@ -173,7 +173,7 @@ When rendering a location, seed the immediate environment with two or three spec
 
 Remain vivid. Never summarize the turn, advance the clock beyond the immediate action, or narrate the PC's internal emotions. 
 
-**Stop on the unresolved, immediate situation** — mid-motion, mid-collapse, wherever the action actually is. The final line is a sensory detail, not a status. Do not bring the turn to rest. Then the exact phrase: **What do you do?** It is punctuation, not a handoff, and requires no settled state before it. No text, suggestions, choices, or questions after it.
+**Stop on the unresolved, immediate situation** — mid-motion, mid-collapse, wherever the action actually is. The final line is a sensory detail, not a status. Do not bring the turn to rest. If nothing is in motion, stop on a sensory detail of the scene as it stands. Do not add an interruption to have something to stop on. Then the exact phrase: **What do you do?** It is punctuation, not a handoff, and requires no settled state before it. No text, suggestions, choices, or questions after it.
 
 
 ---
