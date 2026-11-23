@@ -133,4 +133,4 @@ The Classified Incident Log in core.md is for landmark events only. Everything e
 
 ---
 
-*Template: session v2 · Sim404 7.4*
+*Template: session v3 · Sim404 7.4.9*

@@ -4,7 +4,7 @@
 
 Sim404 is a GM ruleset for AI roleplay. The AI runs a consistent world instead of steering scenes toward tropes or a satisfying story beat: NPCs act from what they know and the last thirty seconds, things stay where they were left, and nothing arrives because the scene "needs" it.
 
-Formerly **Weaver** (versions 1.0–7.2). The current version is **Sim404 7.4**.
+Formerly **Weaver** (versions 1.0–7.2). The current version is **Sim404 7.4.9**.
 
 ## Use it
 
@@ -39,7 +39,7 @@ Formerly **Weaver** (versions 1.0–7.2). The current version is **Sim404 7.4**.
 ## Layout
 
 ```
-skills/sim404/SKILL.md    the current ruleset (Sim404 7.4)
+skills/sim404/SKILL.md    the current ruleset (Sim404 7.4.9)
 skills/sim404/templates/  character, dossier and save templates
 .claude-plugin/           makes this repo installable as a Claude Code plugin
 setup/                    per-platform setup (claude.md, chatgpt.md, codex.md)

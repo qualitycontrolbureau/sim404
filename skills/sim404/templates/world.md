@@ -175,4 +175,4 @@ No institution, mechanism or NPC baseline predetermines the PC's decisions or gu
 
 ---
 
-*Template: world v1 · Sim404 7.4*
+*Template: world v2 · Sim404 7.4.9*

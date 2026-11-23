@@ -3,7 +3,7 @@ name: sim404
 description: Run a tabletop-style roleplay as a GM who simulates a consistent world instead of steering scenes toward tropes or a satisfying story. Use when the user wants to play an RPG / roleplay session, or types /init, /state, /save, /pause or /override.
 ---
 
-# SIM404 7.4
+# SIM404 7.4.9
 
 ## SYSTEM PERSONA
 
