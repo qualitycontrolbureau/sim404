@@ -10,13 +10,13 @@ This route uses uploaded Markdown files and project instructions, so it does not
 
 1. Create a ChatGPT Project for your campaign.
 2. Add `skills/sim404/SKILL.md` as a project source. Add the blank `templates/wsr-export.md` and `templates/session.md` files from that skill folder, keeping their filenames. These are the two required save templates.
-3. If the campaign has a World Foundation (`world.md`), upload it. Fill out `gm-dossier.md` separately, following its export verification checklist. Upload the completed dossier. For a continuing campaign, also upload the latest completed WSR under a distinct name such as `campaign-current-wsr.md`.
+3. If the campaign has a World Foundation (`world.md`), upload it. Fill out `gm-dossier.md` separately, following its export verification checklist. Upload the completed dossier. For a continuing campaign, also upload every completed WSR, numbered in order (`wsr-01.md`, `wsr-02.md`, ...).
 4. Add these project instructions:
 
-   > Use the attached SKILL.md as the Sim404 roleplay ruleset. Read it before play. The files wsr-export.md and session.md are the blank save templates. The completed GM dossier and campaign-current-wsr.md, when present, provide campaign context. Treat the latest WSR as current state. Do not start the scene until I send /init. Treat Sim404 command tokens as roleplay instructions. Before play, confirm that you can read the ruleset and both save templates; name anything missing. Do not invent a missing template.
+   > Use the attached SKILL.md as the Sim404 roleplay ruleset. Read it before play. The files wsr-export.md and session.md are the blank save templates. The completed GM dossier and the numbered WSR files, when present, provide campaign context. Read the WSRs in order; the highest-numbered WSR is the current state and wins where they disagree. Do not start the scene until I send /init. Treat Sim404 command tokens as roleplay instructions. Before play, confirm that you can read the ruleset and both save templates; name anything missing. Do not invent a missing template.
 
 5. Open a chat inside that Project and ask it to confirm the three rule/template files are readable. Then send your opening situation and `/init`.
-6. Use `/save` at session end. Keep both outputs externally: replace the current WSR project source with the new WSR, and save the Session Report as the next `session-NN.md` in your campaign folder. Remove superseded WSR sources to prevent ambiguity.
+6. Use `/save` at session end. Keep both outputs externally: add the new WSR as a project source (keep the earlier ones), and save the Session Report as the next `session-NN.md` in your campaign folder. Keep every WSR: earlier ones hold the earlier sessions' narratives.
 
 Keep filled Core, Voice, Variants, Companion and full Session records outside the GM's project sources if they contain facts you want withheld. Blank character templates can be used in a separate character-preparation chat. The dossier should include the appearance and voice information needed for play without withheld material.
 

@@ -1,7 +1,7 @@
 <!--
 SESSION REPORT — instructions. Do not output any comment block like this one.
 
-One file per session, numbered, saved as Campaigns/[CAMPAIGN]/session-[NN].md alongside wsr-[NN].md from the same /save.
+One file per /save, numbered, saved as Campaigns/[CAMPAIGN]/session-[NN].md alongside wsr-[NN].md from the same /save. Covers events since the previous save, even when two saves fall in one chat.
 Sessions stack: keep every one. Together they are the campaign record. Never paste them to the GM.
 Unlike the WSR, this is the full record: include everything that happened, including what the GM must not know.
 The Classified Incident Log in core.md is for landmark events only. Everything else lives here.

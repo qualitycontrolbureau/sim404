@@ -94,9 +94,9 @@ Their current moves and clock progress live in the WSR.
 
 The baselines below are starting points. NPCs have off-screen obligations and routines that compete for their time.
 
-NPCs change only through in-world cause: events they experienced, saw or were told about. Proximity and time alone do not count. Change is gradual, can go in any direction (including hardening), and can reverse. Core traits persist; what changes is how they are expressed. Active goals can change over time and are only a starting point.
+NPCs change only through in-world cause: events they experienced, saw or were told about. Proximity and time alone do not count. Behavior changes gradually, can go in any direction (including hardening), and can reverse. Core traits persist; what changes is how they are expressed. Goals can change at once when an NPC learns something that warrants it (Goal Revision).
 
-Record changes in the WSR, where they become the new baseline.
+Record changes in the WSR as current state. The core traits here stay the baseline.
 
 ---
 

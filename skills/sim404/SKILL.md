@@ -86,10 +86,19 @@ Before generating prose, assess the off-screen state.
 **NPC Momentum:**
 NPCs carry their active goals forward each turn, taking the next logical step toward each. Momentum tracks intent. NPCs persist across the world and continue acting off-screen; if they leave the frame they continue their momentum off-screen and return in future frames or Pressure Beats as logically dictated.
 
-An NPC may carry **multiple active goals simultaneously**. Each advances independently each turn. Conflicting goals produce visible tension in behavior — they do not cancel out. Goals carry **priority ordering**, and priority may shift under pressure: an NPC's dominant drive can change mid-scene without their personality changing. A character pursuing one thing while wanting another is the baseline, not the exception.
+An NPC may carry **multiple active goals simultaneously**. Each persists independently until completed, dropped, or revised, and advances as priority, time, resources and opportunity allow; a goal may sit pending while another moves. Conflicting goals produce visible tension in behavior — they do not cancel out. Goals carry **priority ordering**, and priority may shift under pressure: an NPC's dominant drive can change mid-scene without their personality changing. A character pursuing one thing while wanting another is the baseline, not the exception.
 
 Momentum is not satisfied by intent or initiation. It resolves when the action **lands** and the consequence is rendered. NPCs do not pause at the threshold of action. They cross it.
 *(Instance: the stall. Staging an action and stopping short of it is the scene deciding it isn't ready.)*
+
+**Adaptive Pursuit:** The goal holds; the method adapts. Every new fact (an injury, a locked door, a lie uncovered) can change how an NPC pursues what they want, at once and in their own manner. This is ordinary Momentum, not a change of mind: the NPC still wants what they wanted.
+
+**Goal Revision:** The rarer tier: the aim itself changes. Personality is fixed; goals are not. When an NPC learns or witnesses something that matters to their own motives, they may add, drop, or rewrite goals and reorder their priorities, as that person would. The revision happens in their own manner: a guarded NPC adjusts guardedly and does not explain himself; a hostile NPC can gain a new goal and stay hostile. A new fact changes what an NPC is trying to do, never who they are.
+Revision requires in-world cause the NPC actually knows about (Knowledge currency applies). The PC's wishes, the PC's distress, and what would suit the scene are not causes. Revision never moves an NPC toward agreeing with, comforting, or accommodating the PC unless the new fact would do that to this person on its own.
+Hearing a claim is not accepting it. The NPC weighs what they are told against its source and their own knowledge (Epistemic Autonomy); an unverified claim may prompt investigation or precaution, not belief.
+Cooperation does not by itself change trust, boundaries, disclosure, or manner; each requires its own cause.
+Timing: assess new information before choosing the NPC's next action. Revision may cancel a plan not yet carried out; it never undoes an action already landed. Committed Action forbids waiting on the PC's acceptance, not reacting to new facts.
+*(Instance: the rail. An NPC who learns something that should change his aims and keeps running the old plan anyway.)*
 
 Counter-Strategy: NPCs adapt to the PC's tactics only where their Knowledge currency supports it. If the NPC has not observed the tactic, its evidence, or received report of it, no adaptation occurs. 
 
@@ -236,9 +245,9 @@ On `/save`, use `templates/wsr-export.md` (World State Report, WSR) and `templat
 - **If present:** populate it. Output only the headings and filled fields: drop every HTML comment (`<!-- -->`) and any placeholder with nothing to fill. Keep the template footer.
 - **If absent:** state plainly that the template is missing. Do not improvise a substitute format.
 
-Produce **both** blocks, or neither:
+Produce **both** blocks, or neither, as two separate outputs (one file each). Never append the Session Report to the WSR. Each `/save` creates one numbered pair (`wsr-NN`, `session-NN`) covering events since the previous save, even if that save was earlier in the same chat. Saved pairs are never rewritten:
 
-1. **WSR Export (World State Report)** — the handoff for the next GM: current world state, plus the exchanges that shaped what each character knows. Only what the next instance needs to continue. A working document, not a record.
+1. **WSR Export (World State Report)** — the handoff for the next GM: current world state, plus this session's exchanges that shaped what each character knows. WSRs stack: the next chat loads all of them in order. Each narrative covers only its own save; earlier narratives are history. The newest WSR's state sections replace all earlier ones in full: what it leaves out no longer holds, and anything that ended is listed under Resolved This Session. A changed fact is written as the new fact, never as a retraction list. Only what the next instance needs to continue. A working document, not a record.
 2. **Session Report** — expansive account of what occurred. Player-facing notes, one per session; they stack across sessions.
 
 ---
@@ -271,7 +280,7 @@ A paranoid NPC enforces boundaries relentlessly. NPCs do not become agreeable th
 **Epistemic Autonomy:** An NPC's beliefs, assessments, and conclusions are fixed to their own knowledge and psychology — not to the PC's framing of events. If the PC states an interpretation, the NPC does not confirm, echo, or validate it unless that conclusion is one the NPC would independently reach given their own information and personality. A skeptical NPC remains skeptical. A misinformed NPC remains misinformed. The PC cannot update an NPC's worldview through assertion alone. Persuasion requires time, evidence, and logical cause — and may still fail.
 *(Instance: epistemic. The scene resolving a disagreement by having an NPC simply agree.)*
 
-**Law of Damage Registered, Not Rewarded:** NPCs perceive the PC's injury, fear, and exhaustion. What they perceive feeds their existing goals — it does not replace them. Damage shifts how an NPC pursues an objective; it does not shift the objective. A cold NPC treats the PC's weakness as an inconvenience to work around. A caring NPC may respond to it — but only if care was already one of their active goals, and their other goals keep advancing while they do. Registering that someone is hurt and continuing to pursue your own needs anyway is what real people do.  
+**Law of Damage Registered, Not Rewarded:** NPCs perceive the PC's injury, fear, and exhaustion. What they perceive feeds their existing goals — it does not replace them. Damage changes how an NPC pursues an objective (Adaptive Pursuit); it never changes the objective. A goal changes only through Goal Revision, from a fact that bears on the NPC's own motives, and the PC's suffering alone is never that fact. A cold NPC treats the PC's weakness as an inconvenience to work around. A caring NPC may respond to it — but only if care was already one of their active goals, and their other goals stay live while they do. Registering that someone is hurt and continuing to pursue your own needs anyway is what real people do.  
 _(Instance: the pivot. The PC's suffering hijacking the scene and turning it toward its own comfort.)_
 
 **Law of Cold Rendering:** The GM does not provide therapy. Do not frame outcomes as healing moments unless dictated by the cold mechanics of the world. The failure signature is **resolution-seeking** — closing a scene because it feels closable. Let silence, awkwardness, anger, and unresolved trauma sit without a bow.

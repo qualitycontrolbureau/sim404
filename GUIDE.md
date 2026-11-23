@@ -52,16 +52,16 @@ Campaigns/
     dossier.md         → to the GM
     opener.md          → to the GM (optional)
     session-01.md      your record
-    wsr-01.md
+    wsr-01.md          → to the GM
     session-02.md      your record
-    wsr-02.md          → to the GM (latest only)
+    wsr-02.md          → to the GM (all WSRs, in order)
 ```
 
 | File | Give it to the GM? |
 |---|---|
-| `world.md` | Yes, if the campaign has one. If it and the latest WSR disagree about the present, the WSR wins |
+| `world.md` | Yes, if the campaign has one. If it and the WSRs disagree about the present, the newest WSR wins |
 | `dossier.md` | Yes, at the start of each session |
-| Latest `wsr-NN.md` | Yes, when continuing. Older WSRs are history: each new one carries forward everything still true |
+| Every `wsr-NN.md` | Yes, when continuing, oldest first. Each adds its session's narrative and the current state; the newest wins where they disagree |
 | `opener.md` | Optional, for an in medias res start |
 | `core`, `voice`, `variants`, companions | No. The dossier is built from them with classified material stripped |
 | `session-NN.md` | No. They're the full record, and the GM would use what it shouldn't know |
@@ -71,7 +71,7 @@ Campaigns/
 A dossier is optional (an in medias res opener works without one) but it gives the GM your character's appearance, relationships and what they know, so it gets them right from the first turn.
 
 1. Fill in `gm-dossier.md` from Core + the variant you're playing. Work through its **Export Verification** checklist: strip anything classified and anything the GM shouldn't know yet.
-2. Open a new chat with Sim404 loaded. Paste the dossier in, and the latest WSR export if you're continuing.
+2. Open a new chat with Sim404 loaded. Paste the dossier in, and every WSR export in order if you're continuing.
 3. Type `/init`.
 
 Use `[square brackets]` to ask the GM something out of character (where is everyone, what does that NPC actually want). Use `/state` for a quick look at the current world state.
