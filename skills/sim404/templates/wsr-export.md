@@ -11,7 +11,7 @@ Recording rules (apply to every section):
 - WSRs stack. The next GM loads every WSR in order, oldest first. Earlier WSRs supply history only.
 - SESSION NARRATIVE covers only events since the previous save. Never retell or compress earlier sessions: their narratives remain in the earlier WSRs.
 - Every other section states the complete current truth and replaces the same section in every earlier WSR in full. Carry forward everything still true, even if it did not come up. Anything left out no longer holds, so anything that ended goes in RESOLVED THIS SESSION.
-- When a fact has changed, write the new fact as a plain current statement ("Azriel knows Ezra felt the bond."). Do not list retracted or false facts. Do not write "previously" or "no longer" unless the change itself is something a character can notice.
+- When a fact has changed, write the new fact as a plain current statement ("The guard knows the courier left."). Do not list retracted or false facts. Do not write "previously" or "no longer" unless the change itself is something a character can notice.
 - Omit a section or row only when there is genuinely nothing to record. Never output an empty placeholder.
 -->
 
