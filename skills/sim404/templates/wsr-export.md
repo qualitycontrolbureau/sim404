@@ -5,6 +5,7 @@ Recording rules (apply to every section):
 - Record what happened and what is true. Do not interpret, summarize meaning, or describe what a moment was about.
 - No mood, tone, theme, or story words. "She did not answer and left the room" — not "the conversation ended in tension."
 - NPC inner states are recorded only as observable behavior or as something the NPC said. The PC's inner state is not recorded at all.
+- GM-only simulation facts (private goals, off-screen actions and their outcomes) are recorded and marked GM-only; they are not character knowledge.
 - Mark the source of every claim: observed, told by whom, or deduced from what. Unverified claims are labeled unverified.
 - Field names match the Short Registry. Do not rename them.
 - WSRs stack. The next GM loads every WSR in order, oldest first. Earlier WSRs supply history only.
@@ -90,9 +91,11 @@ A blind handoff: the next instance has no access to prior chat.
 - **Last action:** [What they did last, or are in the middle of]
 - **Observed behavior:** [What they visibly did or said that shows their state]
 - **Stance toward PC:** [What they have done, said, promised, threatened, or owe]
+- **Between NPCs:** [Established facts about their dealings with other NPCs: what was said, done, owed, or broken]
+- **Routine:** [Schedule, duties, or habits that keep running when nothing interrupts them]
 
 <!--
-One block per NPC. Include absent NPCs if they are tied to an open situation or a clock.
+One block per NPC. Include every NPC with a routine, goal, or relationship still in motion, present or absent, whether or not it involves the PC.
 Observed behavior: no labels ("angry", "warm"), only what was seen or heard.
 Stance toward PC: established facts only.
 -->
@@ -112,6 +115,7 @@ Competing demands record what else pulls on them off-screen, and why a goal has 
 Current intent: what the NPC is set on as of the save, taken when time and opportunity allow, not on the first turn of the next session. It is not a script: new facts change the method (Adaptive Pursuit) or the goal (Goal Revision).
 Goals may be private: decided in the simulation and never spoken. Record them anyway, with the fact that caused them in Evidence; the NPC never has to explain himself to make a goal recordable.
 Fog of war: this table is GM-only. No character knows another's goals unless NPC KNOWLEDGE says so, and the PC learns them only through what the NPC visibly does. Never narrate or hint at a private goal.
+Where an NPC's goal meets another NPC's, name both in Competing demands. Record off-screen steps taken this session and their outcome.
 -->
 
 ---
@@ -216,4 +220,4 @@ Examples: "Cellar lock combination: 4-1-9. Unchanged for three years." / "The ba
 
 ---
 
-*Template: wsr-export v4 · Sim404 7.4.9*
+*Template: wsr-export v5 · Sim404 7.5*
