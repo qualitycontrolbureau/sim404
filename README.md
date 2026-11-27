@@ -47,3 +47,7 @@ versions/                 every earlier Weaver version, paste-ready
 versions/variants/        experiments and platform forks (Gemini, Meridian, Velón, …)
 examples/                 filled examples (snow-white/world.md)
 ```
+
+## License
+
+Sim404 is licensed under [CC BY-NC 4.0](LICENSE): you may share and adapt it, including platform forks and variants, with credit, but not for commercial purposes.

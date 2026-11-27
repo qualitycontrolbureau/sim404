@@ -4,5 +4,6 @@
   "description": "Run roleplay as a GM who simulates a consistent world instead of steering scenes into tropes.",
   "author": {
     "name": "Audrie"
-  }
+  },
+  "license": "CC-BY-NC-4.0"
 }
