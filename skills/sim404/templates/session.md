@@ -7,13 +7,14 @@ Unlike the WSR, this is the full record: include everything that happened, inclu
 The Classified Incident Log in core.md is for landmark events only. Everything else lives here.
 - Record events, not meaning. No mood, theme, or story words in SUMMARY.
 - Field names match the Short Registry and the WSR.
+- Never refer back to an earlier report ("as in session-03", "unchanged from session-04"). Restate the fact.
 - Omit a section only when there is genuinely nothing to record. Never output an empty placeholder.
 -->
 
-# [CHARACTER NAME] — [CAMPAIGN NAME] — Session [NUMBER]
+# [CHARACTER NAME] — [CAMPAIGN NAME] — Session [NN]
 
-> **File Type:** Session Report — one file per session
-> **Paired WSR:** [wsr-NN.md from the same /save]
+> **File Type:** Session Report — one file per /save
+> **Paired WSR:** [wsr-NN.md from the same /save; NN matches this report's number]
 > **Dossier:** [Dossier file / none provided]
 > **Do Not Edit:** Once the next session starts
 > **Feeds Into:** dossier.md (Scene Entry Conditions only)
@@ -21,7 +22,7 @@ The Classified Incident Log in core.md is for landmark events only. Everything e
 
 ---
 
-## SESSION [NUMBER] — [DATE]
+## SESSION [NN]
 
 **CLASSIFICATION:** [Open / Restricted / Air-Gapped]
 **Location:** [Where the scene opens]
@@ -34,6 +35,8 @@ The Classified Incident Log in core.md is for landmark events only. Everything e
 | Name | Status | Awareness Level |
 |---|---|---|
 | | | |
+
+<!-- Awareness Level: how much of this session's key events the character knows. Full (present or fully told), Partial (heard part, or a version of it), None. -->
 
 ---
 
@@ -113,7 +116,7 @@ The Classified Incident Log in core.md is for landmark events only. Everything e
 - **Location:**
 - **PC Vitals:**
 - **Gear changes:**
-- **Emotional Register:** <!-- physical symptoms only — no emotion labels -->
+- **Physical Signs:** <!-- physical symptoms only — no emotion labels -->
 
 ---
 
@@ -133,4 +136,4 @@ The Classified Incident Log in core.md is for landmark events only. Everything e
 
 ---
 
-*Template: session v3 · Sim404 7.4.9*
+*Template: session v4 · Sim404 7.6*

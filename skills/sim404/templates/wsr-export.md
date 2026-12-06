@@ -12,11 +12,14 @@ Recording rules (apply to every section):
 - SESSION NARRATIVE covers only events since the previous save. Never retell or compress earlier sessions: their narratives remain in the earlier WSRs.
 - Every other section states the complete current truth and replaces the same section in every earlier WSR in full. Carry forward everything still true, even if it did not come up. Anything left out no longer holds, so anything that ended goes in RESOLVED THIS SESSION.
 - When a fact has changed, write the new fact as a plain current statement ("The guard knows the courier left."). Do not list retracted or false facts. Do not write "previously" or "no longer" unless the change itself is something a character can notice.
+- Never refer back to an earlier WSR ("as in WSR-03", "unchanged from WSR-04", "all canon from WSR-02 stands"). Restate the fact, or, where a stack summary exists, point to it ("see stack summary: cast").
+- Each fact has one home. Do not repeat it across sections: who knows it goes in NPC KNOWLEDGE, physical evidence in CAUSAL TRACE, what ended in RESOLVED THIS SESSION. No item appears in both LEADS/HOOKS and OPEN SITUATIONS.
+- Drop what has expired: clocks that have passed or fired, news that has arrived, deadlines that are over. Anything that ended goes in RESOLVED THIS SESSION once, then is gone.
 - Omit a section or row only when there is genuinely nothing to record. Never output an empty placeholder.
 -->
 
 **SYSTEM NOTE — WORLD STATE REPORT (WSR)**
-Load this into a new chat running Sim404 with every earlier WSR in this campaign, oldest first, and the dossier listed below if there is one. Earlier WSRs' narratives are still valid history. For the current world state, use only this report: its state sections replace every earlier one. Treat every fact below as canon and resume from the current world state.
+Load this into a new chat running Sim404 with the latest stack summary (if there is one), every WSR after it in order, oldest first, and the files listed below. Earlier narratives are still valid history. For the current world state, use only this report: its state sections replace every earlier one. Fixed canon and the cast come from the stack summary. A GM correction overrides both. Treat every fact below as canon and resume from the current world state.
 
 ---
 
@@ -24,12 +27,14 @@ Load this into a new chat running Sim404 with every earlier WSR in this campaign
 
 **SCENE ID:** [CODE]
 **WSR NUMBER:** [NN, e.g. 03]
-**STACKS ON:** [Earlier WSR files in order, e.g. wsr-01.md, wsr-02.md / none, first WSR]
+**STACKS ON:** [Stack summary, then earlier WSR files after it in order, e.g. stack-01.md, wsr-06.md, wsr-07.md / none, first WSR]
 **DOSSIER:** [Dossier file, e.g. dossier.md / none provided]
+**CAMPAIGN FILES:** [Other files the next GM must load, e.g. world.md, premise.md / none]
 **TIME ELAPSED:** [In-world day and time now; time since the previous WSR]
 
 <!--
-STACKS ON: list every earlier WSR the next GM must also load, in order. Write "none, first WSR" for the first save.
+STACKS ON: list the latest stack summary, then every WSR after it that the next GM must also load, in order. Write "none, first WSR" for the first save.
+CAMPAIGN FILES: setting or premise files the session ran with (World Foundation, premise, records). Name them; do not copy their contents.
 DOSSIER: name the dossier the session ran with. If none was provided, write "none provided": the next GM then works from the WSRs and the opener alone, and must not invent PC details the WSRs do not contain.
 -->
 
@@ -42,7 +47,7 @@ A blind handoff: the next instance has no access to prior chat.
 - This session only. Start where the previous WSR's Scene Resume ended.
 - Chronological order with approximate timestamps or sequencing markers.
 - Every key exchange must include: who spoke, what prompted it (what was said or done by another character that caused this line), who was present to hear it, and what conclusion the listener can or cannot draw from it.
-- Do not summarize dialogue when the exact phrasing matters. If a word choice carries meaning (e.g. "stolen" vs. "taken"), log the exact word.
+- Do not summarize dialogue when the exact phrasing matters. If a word choice carries meaning (e.g. "stolen" vs. "taken"), log the exact word. Log exact words only where the wording changes what someone knows, believes or owes; otherwise record what was said in plain summary.
 - Do not write "Mara provided key intelligence." Write "Mara said [X] to [Y] while [Z] was/wasn't in the room, in response to [Y] showing her [W]. [Y] understood it to mean [V] but has not confirmed this."
 - If an NPC's action was caused by something the PC did, state the causal link explicitly. "The innkeeper baked ginger snaps" is incomplete. "The innkeeper baked ginger snaps because Mara asked him about the courier's food preferences — audibly, directly, not as subconscious suggestion (Mara's claim, confirmed by the innkeeper's behavior)" is complete.
 - Mark whose perspective each piece of information comes from. "The magistrate took the courier" is Mara's claim. It is not verified. Say so.
@@ -96,8 +101,8 @@ A blind handoff: the next instance has no access to prior chat.
 
 <!--
 One block per NPC. Include every NPC with a routine, goal, or relationship still in motion, present or absent, whether or not it involves the PC.
-Observed behavior: no labels ("angry", "warm"), only what was seen or heard.
-Stance toward PC: established facts only.
+Observed behavior: no labels ("angry", "warm", "watchful", "procedural"), only what was seen or heard. This session only; earlier behavior belongs in the narratives or the stack summary.
+Stance toward PC: established facts only, as they stand now. Not a history of the relationship.
 -->
 
 ---
@@ -134,12 +139,21 @@ Where an NPC's goal meets another NPC's, name both in Competing demands. Record 
 
 **Information nobody has shared:**
 - [Fact no character has told any other character]
+- [What was not said, where its absence is a fact others can notice]
 
 <!--
 The only place knowledge is recorded. "How learned" is mandatory: a character acts only on what they observed, deduced from evidence, or received by report. Never on what they had no way to learn.
 Hard constraints: the character cannot act on it until they learn it in-world.
 Information nobody has shared: prevents the GM from distributing knowledge that has never been spoken aloud.
 -->
+
+**Exchanges between NPCs:**
+
+| When | Who told whom | What was said (the version given) | What was left out or changed | PC heard? |
+|---|---|---|---|---|
+| [Time] | [Speaker → listener] | [The account the listener received] | [What the speaker withheld, softened or got wrong] | [Yes / partly / no] |
+
+<!-- Conversations between NPCs, on- or off-screen, including what the GM simulated out of the PC's sight. Record the version each listener received; it may differ from the truth and from what another NPC was told. Off-screen exchanges are GM-only: no character outside the exchange knows them, and they are never narrated or hinted at to the PC. -->
 
 ---
 
@@ -188,11 +202,7 @@ Information nobody has shared: prevents the GM from distributing knowledge that 
 **Physical:**
 - [Object, mark, injury, record — where it is and what it shows]
 
-**Social:**
-- [Who said what to whom, who confirmed what, what was witnessed]
-- [What was not said, where its absence is a fact others can notice]
-
-<!-- Evidence that something happened. -->
+<!-- Physical evidence that something happened. Who said or heard what belongs in NPC KNOWLEDGE, not here. -->
 
 ---
 
@@ -209,6 +219,14 @@ Examples: "Cellar lock combination: 4-1-9. Unchanged for three years." / "The ba
 
 ---
 
+## GM CORRECTIONS
+
+- **[What was rendered wrong]:** [What is actually canon]. [When it was corrected]
+
+<!-- Errors in play that the user or GM corrected: wrong day, wrong name, an injury that should not have happened, a misnumbered location. Carry every correction forward until a stack summary absorbs it. Corrections override anything else in the stack. -->
+
+---
+
 ## SCENE RESUME
 
 **Snapshot:** [Who is where, what is moving, what can be seen and heard]
@@ -220,4 +238,4 @@ Examples: "Cellar lock combination: 4-1-9. Unchanged for three years." / "The ba
 
 ---
 
-*Template: wsr-export v5 · Sim404 7.5*
+*Template: wsr-export v6 · Sim404 7.6*

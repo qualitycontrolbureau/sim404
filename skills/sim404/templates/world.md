@@ -27,7 +27,7 @@ Writing rules:
 > **File authority:** Foundation canon — edit between arcs only
 > **Last Updated:** [DATE]
 
-**Authority:** This file defines established world facts, mechanisms, historical events and NPC baselines. The World State Report (WSR) governs changing circumstances. The GM dossier governs the PC's established personal information.
+**Authority:** This file defines established world facts, mechanisms, historical events and NPC baselines. The World State Report (WSR) governs changing circumstances. The GM dossier governs the PC's established personal information. The stack summary holds in-play history and canon established in play.
 
 ---
 
@@ -116,7 +116,7 @@ Record changes in the WSR as current state. The core traits here stay the baseli
 - **Knowledge baseline:**
 - **Does not know:**
 - **Stance:** [Established facts only: decisions made, positions taken]
-- **Speech:**
+- **Speech:** [Vocabulary, accent, rhythm and verbal habits, distinct from the PC's]
 
 <!--
 One block per NPC. Current condition, position and goals as they stand now live in the WSR — this is the starting baseline.
