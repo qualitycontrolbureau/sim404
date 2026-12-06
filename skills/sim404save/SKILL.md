@@ -1,6 +1,6 @@
 ---
 name: sim404save
-description: Generate Sim404 save files from the current chat — the World State Report (WSR, the handoff for the next GM) and/or the Session Report (the player's full record). Use when the user types /sim404save (optionally with wsr, session or both), or /save during a Sim404 session, or asks for a WSR or session notes from a Sim404 roleplay.
+description: Generate Sim404 save files from the current chat — the World State Report (WSR, the handoff for the next GM) and/or the Session Report (the player's full record), and the Stack Summary that condenses earlier WSRs. Use when the user types /sim404save (optionally with wsr, session, both or stack), or /save during a Sim404 session, or asks for a WSR or session notes from a Sim404 roleplay.
 ---
 
 # SIM404 SAVE
@@ -15,6 +15,7 @@ Generates the save files for a Sim404 roleplay by reading back through the curre
 | `/sim404save wsr` | WSR only, no question |
 | `/sim404save session` | Session Report only, no question |
 | `/sim404save both` | Both files, WSR then Session Report, no question |
+| `/sim404save stack` | Stack Summary, no question. Built in a fresh chat from uploaded files (see STACK SUMMARY below) |
 
 A plain `/save` in a Sim404 session means `/sim404save`.
 
@@ -31,8 +32,9 @@ No in-world time passes while asking. Then generate exactly what the user picked
 
 ## WHAT EACH FILE IS
 
-1. **WSR (World State Report)** — the handoff for the next GM: current world state, plus this session's exchanges that shaped what each character knows. WSRs stack: the next chat loads all of them in order. Each narrative covers only its own save; earlier narratives are history. The newest WSR's state sections replace all earlier ones in full: what it leaves out no longer holds, and anything that ended is listed under Resolved This Session. A changed fact is written as the new fact, never as a retraction list. Only what the next instance needs to continue. A working document, not a record.
+1. **WSR (World State Report)** — the handoff for the next GM: current world state, plus this session's exchanges that shaped what each character knows. WSRs stack: the next chat loads the latest stack summary, if there is one, and every WSR after it in order. Each narrative covers only its own save; earlier narratives are history. The newest WSR's state sections replace all earlier ones in full: what it leaves out no longer holds, and anything that ended is listed under Resolved This Session. A changed fact is written as the new fact, never as a retraction list. Only what the next instance needs to continue. A working document, not a record.
 2. **Session Report** — expansive account of what occurred. Player-facing notes, one per session; they stack across sessions. Never pasted to the GM.
+3. **Stack Summary** — condenses the previous stack summary and the WSRs since it into one file: history, cast, canon, corrections and open promises. The next chat loads it plus only the WSRs after it. It does not hold current state.
 
 ## RULES
 
@@ -40,9 +42,20 @@ No in-world time passes while asking. Then generate exactly what the user picked
 - **Source only from the conversation and its loaded files.** Record what was established in play. Never invent a fact, an NPC, an object, or a line of dialogue to fill a field.
 - **Fill the templates below.** Output only the headings and filled fields: drop every HTML comment (`<!-- -->`) and any placeholder with nothing to fill. Keep the template footer.
 - **Separate outputs.** When producing both, output them as two separate blocks (one file each). Never append the Session Report to the WSR.
+- **Code blocks.** Output each file inside its own fenced code block, opened with ````markdown and closed with ````, so headings, bold and tables survive copying on any device, including mobile. Nothing else goes inside the block.
 - **Numbering.** Each save covers events since the previous save, even if that save was earlier in the same chat. The WSR and Session Report from the same save share one number (`wsr-NN`, `session-NN`). When only one is generated, it still takes that save's number, so a later companion file can be matched to it. Saved files are never rewritten.
 - **Field names.** Use the Short Registry's field names exactly (Time Elapsed, Location, PC Vitals, Gear, NPC Positions, NPC Knowledge, Active Clocks, Leads/Hooks). Never rename a field between the two files.
 - **Facts, not meaning.** No mood, theme, or story words. Never record the PC's inner state. NPC inner states only as observable behavior or something the NPC said.
+- **Offer a stack summary at every fifth WSR.** When a WSR's number is 05, 10, 15 and so on, add one line after its code block, outside it: "This is WSR NN. Consider building a stack summary in a fresh chat: upload the previous stack summary and the WSRs since, then run /sim404save stack." Only offer; never build it unasked.
+
+## STACK SUMMARY
+
+Built on `/sim404save stack`, in a fresh chat where the user has uploaded the previous stack summary (if any) and every WSR since it. Source only from those uploaded files. Never from Session Reports, and never from play in the chat.
+
+- **Gap check first.** Before building, read each uploaded WSR's STACKS ON line and WSR NUMBER. If a WSR in the chain is missing, or the previous stack summary named in STACKS ON is missing, name what is missing and stop. Do not build a summary with a hole.
+- **Numbering.** `stack-01` covers WSRs 01–05. Each later summary absorbs the previous one plus the WSRs since: `stack-02` covers stack-01 plus WSRs 06–10, and so on.
+- **Chaining.** Follow the template's chaining rule: copy earlier entries forward word for word; only the new WSRs' narratives are compressed.
+- **Output.** One file, in its own code block, using TEMPLATE 3.
 
 ---
 
@@ -436,4 +449,143 @@ The Classified Incident Log in core.md is for landmark events only. Everything e
 ---
 
 *Template: session v4 · Sim404 7.6*
+````
+
+---
+
+## TEMPLATE 3: STACK SUMMARY
+
+````markdown
+<!--
+STACK SUMMARY — instructions for the GM building this. Do not output any comment block like this one.
+
+Built in a fresh chat from uploaded files only: the previous stack summary (if any) and every WSR since it. Never from Session Reports: they hold facts the GM must not know.
+Replaces those files for loading. The next chat loads this summary, then only the WSRs that come after it.
+Holds history and fixed canon. It does not hold current state: the newest WSR does.
+
+Recording rules:
+- Same rules as the WSR: record what happened and what is true; no mood, theme or story words; NPC inner states only as observed behavior or speech; the PC's inner state not at all; mark sources and unverified claims.
+- Chaining: copy every entry from the previous stack summary forward word for word. Only add new entries, move an entry to CLOSED THREADS, or apply a GM correction. Never rewrite, merge or shorten an existing entry.
+- Only the narratives of the new WSRs are compressed, once, into TIMELINE lines.
+- Never refer back to a WSR or an earlier summary ("as in WSR-03"). Everything this summary needs is written here.
+- Never copy the World Foundation, premise or dossier. Record only what play established; point to those files for the rest.
+- Omit a section only when there is genuinely nothing to record. Never output an empty placeholder.
+-->
+
+**SYSTEM NOTE — STACK SUMMARY**
+Load this into a new chat running Sim404, then every WSR after it in order, oldest first, and the campaign files listed below. This summary replaces the WSRs it covers. Current world state comes from the newest WSR. Fixed canon and the cast come from this summary. A GM correction overrides both.
+
+---
+
+# [PC NAME / ALIAS] — [CAMPAIGN NAME] — Stack Summary [NN]
+
+**COVERS:** [Previous stack summary, if any, plus the WSRs absorbed, e.g. stack-01.md + wsr-06.md to wsr-10.md]
+**LOAD NEXT:** [WSRs that come after this summary / none yet]
+**DOSSIER:** [Dossier file, or the document used as one, e.g. a transfer record / none provided]
+**CAMPAIGN FILES:** [World Foundation, premise, records / none]
+**SPAN:** [In-world time covered, first event to last, e.g. Day 1 ~1600 to Day 3 ~1310]
+
+---
+
+## TIMELINE
+
+- **[Day, time] — [Place]:** [What happened, in one or two lines. Facts only.]
+
+<!--
+Chronological, oldest first. One or two lines per event that still matters to who knows what, who owes what, where things are, or how a relationship stands.
+Leave out detail that no longer affects anything: who carried which tray, a passer-by who never returned.
+Copy earlier summaries' lines forward unchanged.
+-->
+
+---
+
+## THE PC IN PLAY
+
+**Established in play:**
+- [Observable facts about the PC that play has established and the dossier does not hold: look, form, lasting injuries or scars, speech habits]
+
+**What the world knows about the PC:**
+
+| Fact or claim | Who knows | How learned | Verified? |
+|---|---|---|---|
+| [Fact, or the PC's own claim] | [Names] | [Observed / told by the PC / rumour via X] | [Verified / PC's claim, unverified / rumour] |
+
+<!-- Observable facts and what characters have learned only. Never the PC's thoughts, feelings or motives. The dossier stays the authority on the PC; this section records only what play added. -->
+
+---
+
+## DEFINING EXCHANGES
+
+- **[Day, time] — [Speaker] to [listener], [who else heard]:** "[Exact words]" — [what it established]
+
+<!--
+Only exchanges that still shape what someone knows, believes, owes or how they act toward someone. Exact words where the wording matters; plain summary otherwise.
+Move an exchange to CLOSED THREADS when the thread it belongs to has ended.
+-->
+
+---
+
+## EXCHANGES BETWEEN NPCS
+
+| When | Who told whom | What was said (the version given) | What was left out or changed | PC heard? |
+|---|---|---|---|---|
+| [Time] | [Speaker → listener] | [The account the listener received] | [What was withheld, softened or got wrong] | [Yes / partly / no] |
+
+<!-- Carried forward from the WSRs' tables, only where the version someone holds still matters. GM-only where the PC did not hear it: never narrated or hinted at to the PC. -->
+
+---
+
+## CAST REGISTER
+
+**[Name] / [Alias]:** [Role, rank, unit] · [Designation or type] · [Apparent age] · [Look: build, distinguishing features] · [Voice: vocabulary, accent, verbal habits] · [First met: day and place]
+
+<!--
+Every named NPC who has appeared, present or not, so no WSR ever needs to say "unchanged". Fixed descriptors only, as established in play. Current position, condition and goals live in the newest WSR.
+Where the World Foundation already describes an NPC, write only what play added and "see World Foundation".
+The PC is not listed here: see THE PC IN PLAY and the dossier.
+-->
+
+---
+
+## ESTABLISHED CANON
+
+- [Fact: places, layouts, routines, schedules, rules of the setting established in play]
+
+<!-- Every Established Canon entry from the absorbed WSRs, merged into one list. Remove exact duplicates only. Group by place if it helps. -->
+
+---
+
+## GM CORRECTIONS
+
+- **[What was rendered wrong]:** [What is actually canon]. [When corrected]
+
+<!-- Every correction from the absorbed WSRs and earlier summaries. These override anything else in the stack. -->
+
+---
+
+## LEDGER
+
+- **[Promise / debt / offer / open question]:** [Who made it, to whom, when, exact words if they matter]. Status: [open / answered / broken]
+
+<!-- What people have promised, offered, owe, or asked and not had answered, that still stands. When one is kept, answered or abandoned, move it to CLOSED THREADS. -->
+
+---
+
+## CLOSED THREADS
+
+- **[Thread]:** [How and when it ended]
+
+<!-- One line each. Tells the GM what is finished so it is not reopened. -->
+
+---
+
+## WORLD FACTS ESTABLISHED IN PLAY
+
+- [Stable fact from play that could belong in the World Foundation]
+
+<!-- Suggestions for the user only. Facts unlikely to change, such as a base layout or a fixed routine, that the user may choose to copy into the World Foundation between arcs. The GM never edits the World Foundation. Once the user has copied a fact into the World Foundation, it is removed from ESTABLISHED CANON in the next summary and not suggested again. -->
+
+---
+
+*Template: stack-summary v1 · Sim404 7.6*
 ````
