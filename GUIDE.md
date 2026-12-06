@@ -73,9 +73,17 @@ A dossier is optional (an in medias res opener works without one) but it gives t
 
 1. Fill in `gm-dossier.md` from Core + the variant you're playing. Work through its **Export Verification** checklist: strip anything classified and anything the GM shouldn't know yet.
 2. Open a new chat with Sim404 loaded. Paste the dossier in, and every WSR export in order if you're continuing.
-3. Type `/init`.
+3. Type `[initialise]`. The GM shows the command card, then starts.
 
-Use `[square brackets]` to ask the GM something out of character (where is everyone, what does that NPC actually want). Use `/state` for a quick look at the current world state.
+Anything in `[square brackets]` goes to the GM out of character: a question, a comment, or context (where is everyone, what's the geometry of this room, what does that NPC actually want). No in-world time passes. Commands are brackets too:
+
+| Command | Does |
+|---|---|
+| `[state]` | Quick look at the current world state |
+| `[pause]` | Freeze in-world time until you resume |
+| `[override]` | Overrule the GM's last ruling |
+| `[help]` | Show the command card again |
+| `/sim404save` | Save: asks WSR, Session Report or both |
 
 ## 3. Save at the end: two files, two readers
 
@@ -103,7 +111,7 @@ Sim404 doesn't keep raw transcripts; the Session Report is the record. If you wa
 Before you rely on a campaign on a platform Sim404 hasn't been tested on:
 
 1. Ask the GM to confirm it can read the ruleset and the sim404save skill, without starting play.
-2. Start a small scene; use `/state` and confirm it shows the Short Registry only.
+2. Start a small scene; use `[state]` and confirm it shows the Short Registry only.
 3. Ask a `[bracketed]` out-of-character question without acting; confirm no in-world time passes.
 4. Use `/sim404save both`; confirm it produces both files and doesn't invent facts.
 5. Start a fresh chat with only the ruleset, save skill, templates, dossier and saved WSR. Check positions, elapsed time, gear and who knows what.

@@ -38,7 +38,7 @@ Either way, make sure both skills are switched on in the Skills page.
 
 1. Start a chat. Call the skill with `/` and its name: `/sim404`. Gemini can also pick it up on its own if you ask to play a Sim404 session.
 2. Attach your World Foundation (`world.md`, if any), GM dossier and every WSR so far, numbered in order. Only those: anything attached is visible to the GM.
-3. Send your opening situation, then `/init`. If Gemini opens its own skill menu instead of sending the command, write it as plain text: `Sim404 command: init`.
+3. Send your opening situation, then `[initialise]`. The GM shows the command card; `[help]` shows it again anytime.
 4. To save, use `/sim404save`. It asks whether you want the WSR, the Session Report (uses the most tokens) or both. Save the WSR as the next `wsr-NN.md` and the Session Report as `session-NN.md` in your campaign folder.
 
 ## Updating

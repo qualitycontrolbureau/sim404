@@ -31,13 +31,14 @@ Formerly **Weaver** (versions 1.0–7.2). The current version is **Sim404 7.6**.
 
 | Command | Effect |
 |---|---|
-| `/init` | Initialize or re-initialize world state |
-| `/pause` | Suspend beat generation for a turn |
-| `/state` | Show the Short Registry (current world state) |
+| `[initialise]` | Initialize or re-initialize world state, and show the command card |
+| `[help]` | Show the command card anytime |
+| `[pause]` | Freeze in-world time until resumed |
+| `[state]` | Show the Short Registry (current world state) |
 | `/sim404save` | Asks which save you want: WSR Export (GM handoff, fog of war kept), Session Report (full campaign record, uses the most tokens), or both. `/save` redirects here |
 | `/sim404save wsr` / `session` / `both` | Skips the question |
-| `/override` | Manual GM override of an adjudication |
-| `[text in brackets]` | Out-of-character question to the GM |
+| `[override]` | Manual GM override of an adjudication |
+| `[anything else in brackets]` | Talk to the GM out of character: a question, comment or context. `[[double]]` works too |
 
 ## Layout
 
