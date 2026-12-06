@@ -55,14 +55,16 @@ Campaigns/
     session-01.md      your record
     wsr-01.md          → to the GM
     session-02.md      your record
-    wsr-02.md          → to the GM (all WSRs, in order)
+    wsr-02.md          → to the GM (see the table below)
+    stack-01.md        → to the GM (replaces wsr-01 to 05 for loading)
 ```
 
 | File | Give it to the GM? |
 |---|---|
 | `world.md` | Yes, if the campaign has one. If it and the WSRs disagree about the present, the newest WSR wins |
 | `dossier.md` | Yes, at the start of each session |
-| Every `wsr-NN.md` | Yes, when continuing, oldest first. Each adds its session's narrative and the current state; the newest wins where they disagree |
+| Every `wsr-NN.md` | Yes, when continuing, oldest first. Before your first stack summary, all of them. After one, only the last WSR it covers and any after it |
+| `stack-NN.md` | Yes, the latest one only. It replaces the earlier WSRs it covers |
 | `opener.md` | Optional, for an in medias res start |
 | `core`, `voice`, `variants`, companions | No. The dossier is built from them with classified material stripped |
 | `session-NN.md` | No. They're the full record, and the GM would use what it shouldn't know |
@@ -72,7 +74,7 @@ Campaigns/
 A dossier is optional (an in medias res opener works without one) but it gives the GM your character's appearance, relationships and what they know, so it gets them right from the first turn.
 
 1. Fill in `gm-dossier.md` from Core + the variant you're playing. Work through its **Export Verification** checklist: strip anything classified and anything the GM shouldn't know yet.
-2. Open a new chat with Sim404 loaded. Paste the dossier in, and every WSR export in order if you're continuing.
+2. Open a new chat with Sim404 loaded. Paste the dossier in, and, if you're continuing, your latest stack summary, the last WSR it covers and any WSRs after it (or every WSR in order, if you haven't built a summary yet).
 3. Type `[initialise]`. The GM shows the command card, then starts.
 
 Anything in `[square brackets]` goes to the GM out of character: a question, a comment, or context (where is everyone, what's the geometry of this room, what does that NPC actually want). No in-world time passes. Commands are brackets too:
@@ -100,7 +102,23 @@ The Session Report uses the most tokens because it is much more expansive, so if
 
 Don't "fix" the WSR by adding more facts to it. Its gaps are the point: an AI that knows everything will use it.
 
-The GM can't tell how long the chat is, so it never saves on its own. Type `/sim404save` before the conversation gets too long.
+The GM can't tell how long the chat is, so it never saves on its own. Save at natural breaks, such as the end of a scene, a time skip, or before a big decision, rather than waiting until the chat feels long. Some apps quietly condense long chats, and details are lost before you save (see your platform's setup page).
+
+### Stack summaries (every five WSRs)
+
+WSRs pile up, and every one is another file to load. Every fifth WSR, the save offers to build a **stack summary**: one file that condenses your earlier WSRs into history, cast, canon, corrections and open promises.
+
+**Build it in a fresh chat.** Open a new chat with Sim404 loaded, upload your previous stack summary (if you have one) and every WSR since, and type `/sim404save stack`. If a WSR is missing from the chain, it tells you which one and stops.
+
+**It has no current state**, so always load it with the last WSR it covers:
+
+| You have | Load |
+|---|---|
+| WSRs 01–05, built `stack-01` | `stack-01` + `wsr-05` |
+| Played on to WSR-07 | `stack-01` + `wsr-05` + `wsr-06` + `wsr-07` |
+| Reached WSR-10, built `stack-02` from `stack-01` + WSRs 06–10 | `stack-02` + `wsr-10` |
+
+**Keep every WSR.** The summary decides what you load, not what you keep.
 
 ## 4. Full transcripts (optional)
 

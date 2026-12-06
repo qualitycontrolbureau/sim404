@@ -303,7 +303,7 @@ Examples: "Cellar lock combination: 4-1-9. Unchanged for three years." / "The ba
 
 ---
 
-*Template: wsr-export v6 · Sim404 7.6*
+*Template: wsr-export v6 · Sim404 7.6.1*
 ````
 
 ---
@@ -449,7 +449,7 @@ The Classified Incident Log in core.md is for landmark events only. Everything e
 
 ---
 
-*Template: session v4 · Sim404 7.6*
+*Template: session v4 · Sim404 7.6.1*
 ````
 
 ---
@@ -588,5 +588,5 @@ The PC is not listed here: see THE PC IN PLAY and the dossier.
 
 ---
 
-*Template: stack-summary v1 · Sim404 7.6*
+*Template: stack-summary v1 · Sim404 7.6.1*
 ````

@@ -129,4 +129,4 @@ The PC is not listed here: see THE PC IN PLAY and the dossier.
 
 ---
 
-*Template: stack-summary v1 · Sim404 7.6*
+*Template: stack-summary v1 · Sim404 7.6.1*
