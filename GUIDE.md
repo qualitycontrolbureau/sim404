@@ -17,7 +17,7 @@ To install Sim404 so you don't paste it every time, see the setup for your platf
 - [ChatGPT](setup/chatgpt.md) — Project sources, session setup and saves
 - [Codex](setup/codex.md) — session-only loading or optional local skill installation
 
-**Any other chat AI** (for example, a Gemini Gem): put `SKILL.md` into the instructions field, and add the files in `skills/sim404/templates/` as knowledge files so `/save` can find them. If the current version misbehaves on your model, try an older one from `versions/`; the [changelog](CHANGELOG.md) notes which were built for which platform.
+**Any other chat AI** (for example, a Gemini Gem): put `SKILL.md` into the instructions field, and add [`skills/sim404save/SKILL.md`](skills/sim404save/SKILL.md) (the save skill) and the files in `skills/sim404/templates/` as knowledge files so saves work. If the current version misbehaves on your model, try an older one from `versions/`; the [changelog](CHANGELOG.md) notes which were built for which platform.
 
 ## 1. Build your character (once)
 
@@ -78,7 +78,9 @@ Use `[square brackets]` to ask the GM something out of character (where is every
 
 ## 3. Save at the end: two files, two readers
 
-`/save` always produces both of these. They are deliberately different.
+Saves come from the companion **sim404save** skill. Type `/sim404save` (or `/save`) and it asks which you want: the WSR, the Session Report, or both. They are deliberately different.
+
+The Session Report uses the most tokens because it is much more expansive, so if the chat is running long, save the WSR first. To skip the question, type `/sim404save wsr`, `/sim404save session` or `/sim404save both`.
 
 | | **World State Report** (`wsr-export.md`) | **Session Report** (`session.md`) |
 |---|---|---|
@@ -89,7 +91,7 @@ Use `[square brackets]` to ask the GM something out of character (where is every
 
 Don't "fix" the WSR by adding more facts to it. Its gaps are the point: an AI that knows everything will use it.
 
-The GM can't tell how long the chat is, so it never saves on its own. Type `/save` before the conversation gets too long.
+The GM can't tell how long the chat is, so it never saves on its own. Type `/sim404save` before the conversation gets too long.
 
 ## 4. Full transcripts (optional)
 
@@ -99,8 +101,8 @@ Sim404 doesn't keep raw transcripts; the Session Report is the record. If you wa
 
 Before you rely on a campaign on a platform Sim404 hasn't been tested on:
 
-1. Ask the GM to confirm it can read the ruleset and both save templates, without starting play.
+1. Ask the GM to confirm it can read the ruleset and the sim404save skill, without starting play.
 2. Start a small scene; use `/state` and confirm it shows the Short Registry only.
 3. Ask a `[bracketed]` out-of-character question without acting; confirm no in-world time passes.
-4. Use `/save`; confirm it produces both files and doesn't invent facts.
-5. Start a fresh chat with only the ruleset, templates, dossier and saved WSR. Check positions, elapsed time, gear and who knows what.
+4. Use `/sim404save both`; confirm it produces both files and doesn't invent facts.
+5. Start a fresh chat with only the ruleset, save skill, templates, dossier and saved WSR. Check positions, elapsed time, gear and who knows what.
