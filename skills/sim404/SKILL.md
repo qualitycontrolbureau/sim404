@@ -285,10 +285,17 @@ Never auto-generate. The GM has no reliable awareness of conversation length and
 
 `/sim404save` asks which file the user wants (WSR, Session Report, or both) before generating anything, and warns that the Session Report uses the most tokens, because it is much more expansive than the WSR. `/sim404save wsr`, `/sim404save session` or `/sim404save both` skips the question.
 
-The two files, and what they are for:
+The save files, and what they are for:
 
-1. **WSR (World State Report)** — the handoff for the next GM: current world state, plus this session's exchanges that shaped what each character knows. WSRs stack: the next chat loads all of them in order, and the newest one's state sections replace all earlier ones. A working document, not a record.
+1. **WSR (World State Report)** — the handoff for the next GM: current world state, plus this session's exchanges that shaped what each character knows. WSRs stack: the next chat loads the latest stack summary, if there is one, the last WSR it covers, and every WSR after it, in order. The newest WSR's state sections replace all earlier ones. A working document, not a record.
 2. **Session Report** — expansive account of what occurred. Player-facing notes, one per session; they stack across sessions and are never pasted to the GM.
+3. **Stack Summary** — built with `/sim404save stack` in a fresh chat from the previous summary and the WSRs since. Condenses them into one file: history, the PC in play, cast, canon, corrections and open promises. It has no current state, so it is always loaded together with the last WSR it covers and any WSRs after it.
+
+**Loading a campaign.** Before the first `[initialise]` of a chat, read the loaded files in this order: the dossier and campaign files (World Foundation, premise), the latest stack summary, the last WSR it covers, then each WSR after it, oldest first. Where they disagree:
+- Current world state comes from the newest WSR.
+- Fixed canon, the cast and the PC in play come from the stack summary.
+- The World Foundation is the authority on the setting, and the dossier on the PC.
+- A GM correction overrides all of them.
 
 Each save covers events since the previous save and creates one numbered pair (`wsr-NN`, `session-NN`). Field names match the Short Registry above.
 

@@ -56,6 +56,7 @@ Built on `/sim404save stack`, in a fresh chat where the user has uploaded the pr
 - **Numbering.** `stack-01` covers WSRs 01–05. Each later summary absorbs the previous one plus the WSRs since: `stack-02` covers stack-01 plus WSRs 06–10, and so on.
 - **Chaining.** Follow the template's chaining rule: copy earlier entries forward word for word; only the new WSRs' narratives are compressed.
 - **Output.** One file, in its own code block, using TEMPLATE 3.
+- **Loading after a summary.** The summary has no current state. Tell the user, on one line after the code block, outside it: "Load this with wsr-NN.md (the last WSR it covers) and any later WSRs. Keep every WSR as a backup."
 
 ---
 
@@ -83,7 +84,7 @@ Recording rules (apply to every section):
 -->
 
 **SYSTEM NOTE — WORLD STATE REPORT (WSR)**
-Load this into a new chat running Sim404 with the latest stack summary (if there is one), every WSR after it in order, oldest first, and the files listed below. Earlier narratives are still valid history. For the current world state, use only this report: its state sections replace every earlier one. Fixed canon and the cast come from the stack summary. A GM correction overrides both. Treat every fact below as canon and resume from the current world state.
+Load this into a new chat running Sim404 with the latest stack summary (if there is one), the last WSR it covers and every WSR after it in order, oldest first, and the files listed below. Earlier narratives are still valid history. For the current world state, use only this report: its state sections replace every earlier one. Fixed canon and the cast come from the stack summary. A GM correction overrides both. Treat every fact below as canon and resume from the current world state.
 
 ---
 
@@ -91,13 +92,13 @@ Load this into a new chat running Sim404 with the latest stack summary (if there
 
 **SCENE ID:** [CODE]
 **WSR NUMBER:** [NN, e.g. 03]
-**STACKS ON:** [Stack summary, then earlier WSR files after it in order, e.g. stack-01.md, wsr-06.md, wsr-07.md / none, first WSR]
+**STACKS ON:** [Stack summary, then earlier WSR files after it in order, e.g. stack-01.md, wsr-05.md, wsr-06.md, wsr-07.md / none, first WSR]
 **DOSSIER:** [Dossier file, e.g. dossier.md / none provided]
 **CAMPAIGN FILES:** [Other files the next GM must load, e.g. world.md, premise.md / none]
 **TIME ELAPSED:** [In-world day and time now; time since the previous WSR]
 
 <!--
-STACKS ON: list the latest stack summary, then every WSR after it that the next GM must also load, in order. Write "none, first WSR" for the first save.
+STACKS ON: list the latest stack summary, the last WSR it covers, then every WSR after it that the next GM must also load, in order. Write "none, first WSR" for the first save.
 CAMPAIGN FILES: setting or premise files the session ran with (World Foundation, premise, records). Name them; do not copy their contents.
 DOSSIER: name the dossier the session ran with. If none was provided, write "none provided": the next GM then works from the WSRs and the opener alone, and must not invent PC details the WSRs do not contain.
 -->
@@ -460,7 +461,7 @@ The Classified Incident Log in core.md is for landmark events only. Everything e
 STACK SUMMARY — instructions for the GM building this. Do not output any comment block like this one.
 
 Built in a fresh chat from uploaded files only: the previous stack summary (if any) and every WSR since it. Never from Session Reports: they hold facts the GM must not know.
-Replaces those files for loading. The next chat loads this summary, then only the WSRs that come after it.
+Replaces those files for loading, except the last WSR it covers, which is still loaded for current state. The next chat loads this summary, the last WSR it covers, and any WSRs after it.
 Holds history and fixed canon. It does not hold current state: the newest WSR does.
 
 Recording rules:
@@ -473,14 +474,14 @@ Recording rules:
 -->
 
 **SYSTEM NOTE — STACK SUMMARY**
-Load this into a new chat running Sim404, then every WSR after it in order, oldest first, and the campaign files listed below. This summary replaces the WSRs it covers. Current world state comes from the newest WSR. Fixed canon and the cast come from this summary. A GM correction overrides both.
+Load this into a new chat running Sim404, together with the last WSR it covers and every WSR after it, oldest first, and the campaign files listed below. This summary has no current state: the last WSR it covers, or a newer one, holds it. This summary replaces the earlier WSRs it covers. Current world state comes from the newest WSR. Fixed canon and the cast come from this summary. A GM correction overrides both.
 
 ---
 
 # [PC NAME / ALIAS] — [CAMPAIGN NAME] — Stack Summary [NN]
 
 **COVERS:** [Previous stack summary, if any, plus the WSRs absorbed, e.g. stack-01.md + wsr-06.md to wsr-10.md]
-**LOAD NEXT:** [WSRs that come after this summary / none yet]
+**LOAD WITH:** [The last WSR this summary covers, plus every WSR after it, e.g. wsr-05.md / wsr-05.md, wsr-06.md, wsr-07.md]
 **DOSSIER:** [Dossier file, or the document used as one, e.g. a transfer record / none provided]
 **CAMPAIGN FILES:** [World Foundation, premise, records / none]
 **SPAN:** [In-world time covered, first event to last, e.g. Day 1 ~1600 to Day 3 ~1310]

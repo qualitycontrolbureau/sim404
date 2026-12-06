@@ -19,7 +19,7 @@ Recording rules (apply to every section):
 -->
 
 **SYSTEM NOTE — WORLD STATE REPORT (WSR)**
-Load this into a new chat running Sim404 with the latest stack summary (if there is one), every WSR after it in order, oldest first, and the files listed below. Earlier narratives are still valid history. For the current world state, use only this report: its state sections replace every earlier one. Fixed canon and the cast come from the stack summary. A GM correction overrides both. Treat every fact below as canon and resume from the current world state.
+Load this into a new chat running Sim404 with the latest stack summary (if there is one), the last WSR it covers and every WSR after it in order, oldest first, and the files listed below. Earlier narratives are still valid history. For the current world state, use only this report: its state sections replace every earlier one. Fixed canon and the cast come from the stack summary. A GM correction overrides both. Treat every fact below as canon and resume from the current world state.
 
 ---
 
@@ -27,13 +27,13 @@ Load this into a new chat running Sim404 with the latest stack summary (if there
 
 **SCENE ID:** [CODE]
 **WSR NUMBER:** [NN, e.g. 03]
-**STACKS ON:** [Stack summary, then earlier WSR files after it in order, e.g. stack-01.md, wsr-06.md, wsr-07.md / none, first WSR]
+**STACKS ON:** [Stack summary, then earlier WSR files after it in order, e.g. stack-01.md, wsr-05.md, wsr-06.md, wsr-07.md / none, first WSR]
 **DOSSIER:** [Dossier file, e.g. dossier.md / none provided]
 **CAMPAIGN FILES:** [Other files the next GM must load, e.g. world.md, premise.md / none]
 **TIME ELAPSED:** [In-world day and time now; time since the previous WSR]
 
 <!--
-STACKS ON: list the latest stack summary, then every WSR after it that the next GM must also load, in order. Write "none, first WSR" for the first save.
+STACKS ON: list the latest stack summary, the last WSR it covers, then every WSR after it that the next GM must also load, in order. Write "none, first WSR" for the first save.
 CAMPAIGN FILES: setting or premise files the session ran with (World Foundation, premise, records). Name them; do not copy their contents.
 DOSSIER: name the dossier the session ran with. If none was provided, write "none provided": the next GM then works from the WSRs and the opener alone, and must not invent PC details the WSRs do not contain.
 -->
