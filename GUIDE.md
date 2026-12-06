@@ -15,9 +15,10 @@ To install Sim404 so you don't paste it every time, see the setup for your platf
 
 - [Claude](setup/claude.md) — app, Claude Code, Projects
 - [ChatGPT](setup/chatgpt.md) — Project sources, session setup and saves
+- [Gemini](setup/gemini.md) — upload both skills, play and save
 - [Codex](setup/codex.md) — session-only loading or optional local skill installation
 
-**Any other chat AI** (for example, a Gemini Gem): put `SKILL.md` into the instructions field, and add [`skills/sim404save/SKILL.md`](skills/sim404save/SKILL.md) (the save skill) and the files in `skills/sim404/templates/` as knowledge files so saves work. If the current version misbehaves on your model, try an older one from `versions/`; the [changelog](CHANGELOG.md) notes which were built for which platform.
+**Any other chat AI**: put `SKILL.md` into the instructions field, and add [`skills/sim404save/SKILL.md`](skills/sim404save/SKILL.md) (the save skill) and the files in `skills/sim404/templates/` as knowledge files so saves work. If the current version misbehaves on your model, try an older one from `versions/`; the [changelog](CHANGELOG.md) notes which were built for which platform.
 
 ## 1. Build your character (once)
 

@@ -19,6 +19,8 @@ Formerly **Weaver** (versions 1.0–7.2). The current version is **Sim404 7.6**.
 
 **ChatGPT:** use a Project with the ruleset and the save skill. See [setup/chatgpt.md](setup/chatgpt.md).
 
+**Gemini:** add the two `SKILL.md` files (sim404 and sim404save) as skills: upload on web or Mac, paste on mobile. See [setup/gemini.md](setup/gemini.md).
+
 **Codex:** load the files for a session, or optionally copy the skill into a supported skill folder. See [setup/codex.md](setup/codex.md).
 
 **Other platforms:** see [`setup/`](setup/), or paste `skills/sim404/SKILL.md` (below the `---` header) as the instructions, and add `skills/sim404save/SKILL.md` and `skills/sim404/templates/` as knowledge files.
@@ -44,7 +46,7 @@ skills/sim404/SKILL.md      the current ruleset (Sim404 7.6)
 skills/sim404/templates/    character, dossier and save templates
 skills/sim404save/SKILL.md  the save skill (WSR + Session Report, templates built in)
 .claude-plugin/           makes this repo installable as a Claude Code plugin
-setup/                    per-platform setup (claude.md, chatgpt.md, codex.md)
+setup/                    per-platform setup (claude.md, chatgpt.md, gemini.md, codex.md)
 versions/                 every earlier Weaver version, paste-ready
 versions/variants/        experiments and platform forks (Gemini, Meridian, Velón, …)
 examples/                 filled examples (snow-white/world.md)
