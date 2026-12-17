@@ -88,4 +88,4 @@ One variant = one set of circumstances that consistently produces a distinct ver
 <!-- Repeat structure above for each additional build. -->
 ---
 
-*Template: character-variants v2 · Sim404 7.4*
+*Template: character-variants v2*

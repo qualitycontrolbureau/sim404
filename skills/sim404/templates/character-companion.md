@@ -118,4 +118,4 @@ Visibility Map locks down who knows what — do not skip this section.
 
 ---
 
-*Template: character-companion v2 · Sim404 7.4*
+*Template: character-companion v2*

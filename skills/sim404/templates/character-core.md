@@ -110,4 +110,4 @@
 - [ ] Retain: <!-- active hooks or scene-entry conditions -->
 ---
 
-*Template: character-core v2 · Sim404 7.4*
+*Template: character-core v2*

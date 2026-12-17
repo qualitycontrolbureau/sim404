@@ -134,4 +134,4 @@ List limits on what the GM may do or show. Do not list pacing or story direction
 
 ---
 
-*Template: gm-dossier v2 · Sim404 7.4*
+*Template: gm-dossier v2*

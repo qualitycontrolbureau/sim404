@@ -238,4 +238,4 @@ Examples: "Cellar lock combination: 4-1-9. Unchanged for three years." / "The ba
 
 ---
 
-*Template: wsr-export v6 · Sim404 7.6.2*
+*Template: wsr-export v6*

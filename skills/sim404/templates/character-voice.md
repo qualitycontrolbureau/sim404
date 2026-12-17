@@ -77,4 +77,4 @@
 - **Contrast:** <!-- what this voice is explicitly unlike -->
 ---
 
-*Template: character-voice v2 · Sim404 7.4*
+*Template: character-voice v2*
