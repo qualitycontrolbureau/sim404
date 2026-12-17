@@ -4,7 +4,7 @@
 
 Sim404 is a GM ruleset for AI roleplay. The AI runs a consistent world instead of steering scenes toward tropes or a satisfying story beat: NPCs act from what they know and the last thirty seconds, things stay where they were left, and nothing arrives because the scene "needs" it.
 
-Formerly **Weaver** (versions 1.0–7.2). The current version is **Sim404 7.6.3**. It comes as two skills: **sim404** runs the game, **sim404save** writes the save files.
+Formerly **Weaver** (versions 1.0–7.2). The current version is **Sim404 7.6.4**. It comes as two skills: **sim404** runs the game, **sim404save** writes the save files.
 
 ## Use it
 
@@ -44,7 +44,7 @@ Formerly **Weaver** (versions 1.0–7.2). The current version is **Sim404 7.6.3*
 ## Layout
 
 ```
-skills/sim404/SKILL.md      the current ruleset (Sim404 7.6.3)
+skills/sim404/SKILL.md      the current ruleset (Sim404 7.6.4)
 skills/sim404/templates/    character, dossier, world and save templates
 skills/sim404save/SKILL.md  the save skill (WSR, Session Report and Stack Summary, templates built in)
 .claude-plugin/             makes this repo installable as a Claude Code plugin
@@ -53,6 +53,21 @@ versions/                   every earlier Weaver version, paste-ready
 versions/variants/          experiments and platform forks (Gemini, Meridian, Velón, …)
 examples/                   filled examples (snow-white/world.md)
 ```
+
+## Problems and suggestions
+
+Sim404 is a ruleset, so problems show up as the GM doing something it shouldn't: steering the story, forgetting state, piling trouble on the PC, NPCs knowing things they couldn't. If you run into one, or have an idea, [open an issue](https://github.com/qualitycontrolbureau/sim404/issues).
+
+A useful report has:
+
+- **Version and platform:** the Sim404 version (top of `SKILL.md`) and the model or app you played on.
+- **What happened:** the turn or turns where it went wrong. A short excerpt is enough.
+- **What you expected:** what the rules say should have happened, if you know which rule.
+- **How often:** once, or every time in that kind of scene. If you tried another model, say whether it did the same.
+
+Trim excerpts to what shows the problem. Don't post anything from your roleplay you wouldn't want public.
+
+Suggestions for rules, templates or platform setup are welcome the same way.
 
 ## License
 
