@@ -25,7 +25,12 @@ Load this into a new chat running Sim404, together with the last WSR it covers a
 **LOAD WITH:** [The last WSR this summary covers, plus every WSR after it, e.g. wsr-05.md / wsr-05.md, wsr-06.md, wsr-07.md]
 **DOSSIER:** [Dossier file, or the document used as one, e.g. a transfer record / none provided]
 **CAMPAIGN FILES:** [World Foundation, premise, records / none]
+**CANON SOURCE:** [What the setting is based on, naming the version where several exist, e.g. The Hobbit (book) / The Hobbit films (Jackson) / world bible: world.md / original]
 **SPAN:** [In-world time covered, first event to last, e.g. Day 1 ~1600 to Day 3 ~1310]
+
+<!--
+CANON SOURCE: copy the World Foundation's Canon source line if there is one. Where versions of the source differ (book or film, a game era, a continuity), name the one this campaign follows. Wherever the files are silent, this decides which canon applies.
+-->
 
 ---
 
@@ -129,4 +134,4 @@ The PC is not listed here: see THE PC IN PLAY and the dossier.
 
 ---
 
-*Template: stack-summary v1*
+*Template: stack-summary v2*

@@ -30,11 +30,13 @@ Load this into a new chat running Sim404 with the latest stack summary (if there
 **STACKS ON:** [Stack summary, then earlier WSR files after it in order, e.g. stack-01.md, wsr-05.md, wsr-06.md, wsr-07.md / none, first WSR]
 **DOSSIER:** [Dossier file, e.g. dossier.md / none provided]
 **CAMPAIGN FILES:** [Other files the next GM must load, e.g. world.md, premise.md / none]
+**CANON SOURCE:** [What the setting is based on, naming the version where several exist, e.g. The Hobbit (book) / The Hobbit films (Jackson) / world bible: world.md / original]
 **TIME ELAPSED:** [In-world day and time now; time since the previous WSR]
 
 <!--
 STACKS ON: list the latest stack summary, the last WSR it covers, then every WSR after it that the next GM must also load, in order. Write "none, first WSR" for the first save.
 CAMPAIGN FILES: setting or premise files the session ran with (World Foundation, premise, records). Name them; do not copy their contents.
+CANON SOURCE: copy the World Foundation's Canon source line if there is one. Where versions of the source differ (book or film, a game era, a continuity), name the one this campaign follows. Wherever the files are silent, this decides which canon applies.
 DOSSIER: name the dossier the session ran with. If none was provided, write "none provided": the next GM then works from the WSRs and the opener alone, and must not invent PC details the WSRs do not contain.
 -->
 
@@ -238,4 +240,4 @@ Examples: "Cellar lock combination: 4-1-9. Unchanged for three years." / "The ba
 
 ---
 
-*Template: wsr-export v6*
+*Template: wsr-export v7*
