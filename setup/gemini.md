@@ -36,20 +36,20 @@ Either way, make sure both skills are switched on in the Skills page.
 
 ## Play
 
-1. Start a chat. Call the skill with `/` and its name: `/sim404`. Gemini can also pick it up on its own if you ask to play a Sim404 session.
+1. Start a chat. Type `@` and pick the skill: `@sim404`. If `@` doesn't bring it up, your account still has the older shortcut: use `/sim404`. Gemini can also pick it up on its own if you ask to play a Sim404 session.
 2. Attach your World Foundation (`world.md`, if any), GM dossier and your saves: the latest stack summary, the last WSR it covers and any after it (or every WSR, before your first summary). Only those: anything attached is visible to the GM.
 3. Send your opening situation, then `[initialise]`. The GM shows the command card; `[help]` shows it again anytime.
-4. To save, use `/sim404save`. It asks whether you want the WSR, the Session Report (uses the most tokens) or both. Save the WSR as the next `wsr-NN.md` and the Session Report as `session-NN.md` in your campaign folder.
+4. To save, use `@sim404save` (or `/sim404save` on the older shortcut). It asks whether you want the WSR, the Session Report (uses the most tokens) or both. Save the WSR as the next `wsr-NN.md` and the Session Report as `session-NN.md` in your campaign folder.
 
 ## Tips and tricks
 
 **Save at natural breaks.** On long chats, Gemini quietly condenses earlier messages to make room, and details get lost before you save. Save at the end of a scene or before a time skip, not when the chat already feels long.
 
-**Fork to recover or branch.** If a save seems to have missed something after a long chat, or you want to try a different path, go back to an earlier message, start a new branch of the chat from there, and run `/sim404save`. You get a WSR from that point. ChatGPT may let you do the same.
+**Fork to recover or branch.** If a save seems to have missed something after a long chat, or you want to try a different path, go back to an earlier message, start a new branch of the chat from there, and run `@sim404save`. You get a WSR from that point. ChatGPT may let you do the same.
 
 **Mobile allows 10 files per upload.** Plan for it: World Foundation, premise and dossier already take three. Stack summaries keep the rest down to the summary and a few WSRs.
 
-**Build stack summaries in a fresh chat.** Upload only the previous summary and the WSRs since, then run `/sim404save stack`.
+**Build stack summaries in a fresh chat.** Upload only the previous summary and the WSRs since, then run `@sim404save stack`.
 
 ## Updating
 
