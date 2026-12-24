@@ -103,7 +103,7 @@ Stance toward PC: what they have done, said, promised, threatened, or owe. No la
 
 ---
 
-## Leads/Hooks & Open Situations
+## Latent World State — Not Active Objectives
 
 - **[Lead or situation]:** [What is known, where it stands]
 
@@ -134,4 +134,4 @@ List limits on what the GM may do or show. Do not list pacing or story direction
 
 ---
 
-*Template: gm-dossier v2*
+*Template: gm-dossier v3*

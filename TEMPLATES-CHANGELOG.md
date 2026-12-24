@@ -43,7 +43,8 @@ Entries before Sim404 7.6.6 are taken from the main CHANGELOG.
 
 | Version | Released in | What changed |
 |---|---|---|
-| **v2** | Sim404 7.4.2 | Instructions moved into comments; neutral stance and leads wording; canonical field names; content-boundary field. |
+| **v3** | Sim404 7.6.7 | "Leads/Hooks & Open Situations" renamed "Latent World State — Not Active Objectives". |
+| v2 | Sim404 7.4.2 | Instructions moved into comments; neutral stance and leads wording; canonical field names; content-boundary field. |
 | v1 | Sim404 7.2 | First versioned template. |
 
 ## Character templates (`character-core`, `character-voice`, `character-variants`, `character-companion`)
